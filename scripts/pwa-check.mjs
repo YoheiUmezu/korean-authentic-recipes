@@ -4,13 +4,17 @@
 // the list, the cached images and a dish's details. Stops the servers on exit. No external network is used.
 import { chromium } from 'playwright';
 import path from 'node:path';
+import fs from 'node:fs';
+import os from 'node:os';
 import { fileURLToPath } from 'node:url';
 import { startLocalDist } from './local-dist.mjs';
 
 const dist = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../web/dist');
 const site = await startLocalDist(dist);
 const base = site.appUrl;
-const browser = await chromium.launch();
+// A persistent profile gets a normal storage quota. An in-memory context has a small one, and opaque (no-CORS) images are
+// padded to several MB each in Cache Storage, so some puts failed at random there.
+const profile = fs.mkdtempSync(path.join(os.tmpdir(), 'krd-prof-'));
 let failed = false;
 const check = (ok, msg) => { console.log(`${ok ? 'PASS' : 'FAIL'}  ${msg}`); if (!ok) failed = true; };
 const loadedImages = async (page) => {
@@ -24,7 +28,7 @@ const loadedImages = async (page) => {
 };
 
 try {
-  const ctx = await browser.newContext({ viewport: { width: 1280, height: 900 } });
+  const ctx = await chromium.launchPersistentContext(profile, { viewport: { width: 1280, height: 900 } });
   const page = await ctx.newPage();
   await page.goto(base, { waitUntil: 'networkidle' });
   await page.waitForSelector('html[data-ready="true"]');
@@ -68,7 +72,7 @@ try {
   check(await detail.locator('ol, ul').count() > 0 && (await toggle.getAttribute('aria-expanded')) === 'true', 'offline: first dish detail opens (ingredients/steps rendered)');
   await ctx.close();
 } finally {
-  await browser.close();
+  fs.rmSync(profile, { recursive: true, force: true });
   await site.close();
 }
 console.log(failed ? 'PWA check FAILED' : 'PWA check OK');
