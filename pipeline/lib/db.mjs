@@ -29,7 +29,8 @@ CREATE TABLE IF NOT EXISTS recipes (
   source_name TEXT NOT NULL,
   image_key   TEXT NOT NULL,
   steps_json  TEXT NOT NULL,
-  notes_alt_json TEXT NOT NULL
+  notes_alt_json TEXT NOT NULL,
+  image_credit TEXT NOT NULL DEFAULT ''
 );
 CREATE TABLE IF NOT EXISTS recipe_ingredients (
   recipe_slug TEXT NOT NULL REFERENCES recipes(slug) ON DELETE CASCADE,
@@ -56,7 +57,7 @@ export function openDb(file) {
   db.exec('PRAGMA journal_mode = DELETE; PRAGMA foreign_keys = OFF;');
   // The tables are a derived, fully re-synced store: a file from an older schema is rebuilt rather than altered.
   const existing = db.prepare("PRAGMA table_info('recipes')").all();
-  if (existing.length && !(existing.some((c) => c.name === 'source_kind') && existing.some((c) => c.name === 'region_basis'))) {
+  if (existing.length && !(existing.some((c) => c.name === 'source_kind') && existing.some((c) => c.name === 'region_basis') && existing.some((c) => c.name === 'image_credit'))) {
     db.exec('DROP TABLE IF EXISTS recipe_ingredients; DROP TABLE IF EXISTS raw_sources; DROP TABLE IF EXISTS recipes; DROP TABLE IF EXISTS ingredients;');
   }
   db.exec(SCHEMA);
@@ -67,7 +68,7 @@ export function openDb(file) {
 export function upsertAll(db, { dictionary, recipes, metas = {} }) {
   const insIng = db.prepare(`INSERT INTO ingredients (canonical,label_ja,label_ko,romaja,category,image_key,aliases_json) VALUES (?,?,?,?,?,?,?)
     ON CONFLICT(canonical) DO UPDATE SET label_ja=excluded.label_ja,label_ko=excluded.label_ko,romaja=excluded.romaja,category=excluded.category,image_key=excluded.image_key,aliases_json=excluded.aliases_json`);
-  const cols = 'slug,title_ja,title_kana,title_ko,region,province,region_basis,source_kind,category,authenticity_score,data_status,source_url,source_name,image_key,steps_json,notes_alt_json';
+  const cols = 'slug,title_ja,title_kana,title_ko,region,province,region_basis,source_kind,category,authenticity_score,data_status,source_url,source_name,image_key,steps_json,notes_alt_json,image_credit';
   const upd = cols.split(',').slice(1).map((c) => `${c}=excluded.${c}`).join(',');
   const insRec = db.prepare(`INSERT INTO recipes (${cols}) VALUES (${cols.split(',').map(() => '?').join(',')}) ON CONFLICT(slug) DO UPDATE SET ${upd}`);
   const delRI = db.prepare('DELETE FROM recipe_ingredients WHERE recipe_slug = ?');
@@ -80,7 +81,7 @@ export function upsertAll(db, { dictionary, recipes, metas = {} }) {
       insIng.run(canonical, e.label_ja, e.label_ko, e.romaja, e.category, e.image_key ?? `korean/ingredients/${canonical}.webp`, JSON.stringify([...(e.aliases ?? [])]));
     }
     for (const r of recipes) {
-      insRec.run(r.slug, r.title_ja, r.title_kana ?? '', r.title_ko, r.region, r.province ?? null, r.region_basis, r.source_kind, r.category, r.authenticity_score, r.data_status, r.source_url, r.source_name, r.image_key, JSON.stringify(r.steps), JSON.stringify(r.notes_alt));
+      insRec.run(r.slug, r.title_ja, r.title_kana ?? '', r.title_ko, r.region, r.province ?? null, r.region_basis, r.source_kind, r.category, r.authenticity_score, r.data_status, r.source_url, r.source_name, r.image_key, JSON.stringify(r.steps), JSON.stringify(r.notes_alt), r.image_credit ?? '');
       delRI.run(r.slug);
       r.ingredients.forEach((i, idx) => insRI.run(r.slug, i.canonical, idx, i.required ? 1 : 0, i.amount_label));
       const m = metas[r.slug]?.[0];
@@ -119,7 +120,7 @@ export function readDataset(db) {
       region: r.region, province: r.province, region_basis: r.region_basis, source_kind: r.source_kind, category: r.category,
       authenticity_score: r.authenticity_score, data_status: r.data_status, source_url: r.source_url, source_name: r.source_name, image_key: r.image_key,
       ingredients: ri.all(r.slug).map((i) => ({ canonical: i.canonical, required: i.required === 1, amount_label: i.amount_label })),
-      steps: JSON.parse(r.steps_json), notes_alt: JSON.parse(r.notes_alt_json),
+      steps: JSON.parse(r.steps_json), notes_alt: JSON.parse(r.notes_alt_json), image_credit: r.image_credit ?? '',
     });
   }
   return { ingredients, recipes };

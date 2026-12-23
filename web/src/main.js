@@ -201,6 +201,7 @@ function cardHtml(m, hasSel) {
   const source = r.source_url
     ? `<p class="source"><span>出典:</span> <a href="${esc(r.source_url)}" target="_blank" rel="noopener noreferrer">${esc(host)}${ICON.ext}<span class="sr-only">（新しいタブで開く）</span></a></p>`
     : `<p class="source"><span>${sample ? '出典 URL なし（サンプル）' : '出典なし'}</span></p>`;
+  const credit = r.image_credit && !r.image_key.startsWith('korean/fallbacks/') ? `<p class="source"><span>写真:</span> ${esc(r.image_credit)}</p>` : '';
   const notes = r.notes_alt.length ? `<section class="notes" aria-labelledby="n-${esc(r.slug)}"><h4 id="n-${esc(r.slug)}">代替・補足メモ</h4><p class="notes__lead">伝統的な工程とは別枠の、参考情報です。</p><ul>${r.notes_alt.map((n) => `<li>${esc(n)}</li>`).join('')}</ul></section>` : '';
   const reg = state.regions.regions[r.region];
   const prov = r.province ? state.regions.provinces[r.province] : null;
@@ -211,7 +212,7 @@ function cardHtml(m, hasSel) {
   const kindLine = `<p class="kind-note"><span>出典の種別:</span> <strong>${esc(kind.label_ja)}</strong> — ${esc(kind.note_ja)}</p>`;
   const basis = `<p class="kind-note"><span>地域の根拠:</span> ${esc(r.region_basis)}</p>`;
   return `<li><article class="card" data-slug="${esc(r.slug)}" data-region="${r.region}">
-    <div class="card__media">${imgTag({ key: r.image_key, category: r.category, alt: `${r.title_kana}のイメージ（生成プレースホルダ）`, w: 184, h: 138 })}</div>
+    <div class="card__media">${imgTag({ key: r.image_key, category: r.category, alt: r.image_key.startsWith('korean/fallbacks/') ? `${r.title_kana}のイメージ（カテゴリ共通の代替イラスト）` : `${r.title_kana}の料理写真`, w: 184, h: 138 })}</div>
     <div class="card__head"><div class="card__titles"><h3 class="card__ja">${titleHtml(r)}</h3><p class="card__ko" lang="ko">${esc(r.title_ko)}</p>
       <div class="tags">${tags}</div></div>
       <div class="badge" role="img" aria-label="伝統度 ${r.authenticity_score}／5">伝統度 ${r.authenticity_score}／5<div class="badge__dots" aria-hidden="true">${dots}</div></div></div>
@@ -222,6 +223,7 @@ function cardHtml(m, hasSel) {
       <section aria-label="伝統的な作り方（日本語と韓国語原文）"><h4>伝統的な作り方 <span class="h4__sub">日本語＋原文（韓国語）</span></h4><ol class="steps">${r.steps.map((s) => `<li><p class="step__ja">${esc(s.ja)}</p><p class="step__ko" lang="ko">${esc(s.ko)}</p></li>`).join('')}</ol></section>
       ${notes}
       ${basis}
+      ${credit}
       ${kindLine}
       ${source}
     </div></div></div>

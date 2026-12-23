@@ -65,6 +65,7 @@ export function normalizeRecord(rec, dictionary, resolver, regions) {
       ingredients: [...merged.values()],
       steps: formatSteps(rec.steps),
       notes_alt: rec.notes_alt ?? [],
+      image_credit: rec.image_credit ?? '',
     },
     meta: {
       source_name: rec.source_name ?? '', computed_score: sc.computed, score_parts: sc.parts, score_override: sc.override, unresolved, file: rec.__file,

@@ -189,6 +189,8 @@ details[open] > summary .chev { rotate: 180deg; }
 .tag--region[data-tone="gyeongsang"] { --tone: var(--teal); } .tag--region[data-tone="jeju"] { --tone: var(--gardenia); }
 .tag--region[data-tone="north-origin"] { --tone: var(--accent); }
 .tag--plain { border-style: dashed; color: var(--ink-soft); }
+/* long labels (e.g. 전・무침・나물（チヂミ・和え物・ナムル）) wrap inside the box instead of overflowing it */
+.tag { max-width: 100%; flex-wrap: wrap; line-height: 1.35; padding-top: 3px; padding-bottom: 3px; }
 .tag--kind { font-weight: 700; }
 .tag--kind[data-kind="official"] { background: var(--ink); color: var(--cotton); border-color: var(--ink); }
 .tag--kind[data-kind="community"] { background: transparent; border-color: var(--ink); }

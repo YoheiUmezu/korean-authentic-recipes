@@ -1,17 +1,422 @@
 [
-  { "id": "seolleongtang", "slugs": ["seolleongtang"], "ko": "설렁탕", "romaja": "seolleongtang", "kana": "ソルロンタン", "basis": "established", "note": "日本の料理書・韓国料理店で一般に「ソルロンタン」。サンプルのため個別の出典 URL は未収集", "desc": "牛骨と牛バラ肉を長時間煮出した白濁スープのご飯もの" },
-  { "id": "suwon-galbi", "slugs": ["suwon-galbi"], "ko": "수원갈비", "romaja": "suwongalbi", "kana": "スウォンカルビ", "basis": "phonetic", "note": "水原の発音（スウォン）＋カルビ", "desc": "水原名物の、タレに漬けた牛カルビ焼き" },
-  { "id": "pyeongyang-naengmyeon", "slugs": ["pyeongyang-naengmyeon"], "ko": "평양냉면", "romaja": "pyeongyangnaengmyeon", "kana": "ピョンヤンネンミョン", "basis": "established", "note": "「平壌冷麺（ピョンヤンネンミョン）」として一般に定着。サンプルのため個別の出典 URL は未収集", "desc": "そば粉の麺を冷たい牛スープで食べる平壌の冷麺" },
-  { "id": "makguksu", "slugs": ["makguksu"], "ko": "막국수", "romaja": "makguksu", "kana": "マッククス", "basis": "phonetic", "note": "발음: 막국수［막꾹쑤］をカタカナ化（日本語資料での定着は未確認）", "desc": "そば粉の麺をタレで和える江原道の郷土麺" },
-  { "id": "gamja-ongsimi", "slugs": ["gamja-ongsimi"], "ko": "감자옹심이", "romaja": "gamjaongsimi", "kana": "カムジャオンシミ", "basis": "phonetic", "note": "발음: 감자옹심이をカタカナ化（定着は未確認）", "desc": "すりおろしじゃがいもの団子を煮干しだしで煮る江原道の汁物" },
-  { "id": "olgaengi-guk", "slugs": ["olgaengi-guk"], "ko": "올갱이국", "romaja": "olgaengiguk", "kana": "オルゲンイグク", "basis": "phonetic", "note": "발음: 올갱이국［올갱이국］をカタカナ化（定着は未確認）", "desc": "カワニナを味噌仕立てで煮てニラを加える忠清北道の汁物" },
-  { "id": "jeonju-bibimbap", "slugs": ["jeonju-bibimbap"], "ko": "전주비빔밥", "romaja": "jeonjubibimbap", "kana": "チョンジュビビンバ", "basis": "established", "note": "「ビビンバ」は日本で定着、全州は「チョンジュ」。サンプルのため個別の出典 URL は未収集", "desc": "全州伝統のナムルをのせて混ぜるビビンバ" },
-  { "id": "kkomak-muchim", "slugs": ["kkomak-muchim"], "ko": "꼬막무침", "romaja": "kkomakmuchim", "kana": "コマンムチム", "basis": "phonetic", "note": "발음: 꼬막무침［꼬망무침］（鼻音化）をカタカナ化", "desc": "ゆでたコマク貝を薬味ダレで和えた全羅南道のおかず" },
-  { "id": "dongnae-pajeon", "slugs": ["dongnae-pajeon"], "ko": "동래파전", "romaja": "dongnaepajeon", "kana": "トンネパジョン", "basis": "phonetic", "note": "발음: 동래파전をカタカナ化（定着は未確認。「パジョン」は日本で一般的）", "desc": "わけぎと海鮮をのせて焼く釜山・東莱のネギチヂミ" },
-  { "id": "andong-jjimdak", "slugs": ["andong-jjimdak"], "ko": "안동찜닭", "romaja": "andongjjimdak", "kana": "アンドンチムタク", "basis": "phonetic", "note": "발음: 안동찜닭［안동찜닥］をカタカナ化（定着は未確認）", "desc": "鶏肉と春雨を醤油ダレで煮つめた安東の名物" },
-  { "id": "galchi-jorim", "slugs": ["galchi-jorim"], "ko": "갈치조림", "romaja": "galchijorim", "kana": "カルチジョリム", "basis": "phonetic", "note": "발음: 갈치조림をカタカナ化（定着は未確認）", "desc": "済州の太刀魚を大根とピリ辛ダレで煮つけた料理" },
-  { "id": "gogi-guksu", "slugs": ["gogi-guksu"], "ko": "고기국수", "romaja": "gogiguksu", "kana": "コギグクス", "basis": "phonetic", "note": "발음: 고기국수［고기국쑤］をカタカナ化（定着は未確認）", "desc": "豚骨スープにゆで豚をのせる済州の郷土麺" },
-  { "id": "kimchi-jjigae", "slugs": ["kimchi-jjigae"], "ko": "김치찌개", "romaja": "gimchijjigae", "kana": "キムチチゲ", "basis": "established", "note": "「キムチチゲ」として日本で定着。サンプルのため個別の出典 URL は未収集", "desc": "熟成キムチと豚肉を煮込む韓国の代表的な鍋" },
-  { "id": "bulgogi", "slugs": ["bulgogi"], "ko": "불고기", "romaja": "bulgogi", "kana": "プルコギ", "basis": "established", "note": "「プルコギ」として日本で定着。サンプルのため個別の出典 URL は未収集", "desc": "薄切り牛肉を醤油ダレに漬けて焼く伝統料理" },
-  { "id": "miyeok-guk", "slugs": ["miyeok-guk"], "ko": "미역국", "romaja": "miyeokguk", "kana": "ミヨックク", "basis": "phonetic", "note": "발음: 미역국［미역꾹］をカタカナ化（「ミヨックッ」とも書かれ、定着は未確認）", "desc": "ワカメと牛肉を煮る、誕生日や産後に食べるスープ" }
+  {
+    "id": "makguksu",
+    "slugs": [
+      "makguksu"
+    ],
+    "ko": "막국수",
+    "romaja": "makguksu",
+    "kana": "マッククス",
+    "basis": "phonetic",
+    "note": "日本語での定着表記を確認できず、韓国語の発音をカタカナにした。",
+    "desc": "そば粉の麺をキムチ汁で和える江原道の麺料理"
+  },
+  {
+    "id": "galbi-jjim",
+    "slugs": [
+      "galbi-jjim"
+    ],
+    "ko": "갈비찜",
+    "romaja": "galbijjim",
+    "kana": "カルビチム",
+    "basis": "established",
+    "note": "https://delishkitchen.tv/articles/594 / https://macaro-ni.jp/45418 がカルビチムの表記",
+    "desc": "牛の骨付きカルビを甘辛い醤油ダレで煮込んだ料理"
+  },
+  {
+    "id": "bulgogi",
+    "slugs": [
+      "bulgogi"
+    ],
+    "ko": "불고기",
+    "romaja": "bulgogi",
+    "kana": "プルコギ",
+    "basis": "established",
+    "note": "https://macaro-ni.jp/48305 / https://delishkitchen.tv/articles/1130 がプルコギの表記",
+    "desc": "薄切り牛肉を甘い醤油ダレに漬けて焼く料理"
+  },
+  {
+    "id": "doenjang-jjigae",
+    "slugs": [
+      "doenjang-jjigae"
+    ],
+    "ko": "된장찌개",
+    "romaja": "doenjang-jjigae",
+    "kana": "テンジャンチゲ",
+    "basis": "established",
+    "note": "https://delishkitchen.tv/articles/2383 / https://macaro-ni.jp/39970 がテンジャンチゲの表記",
+    "desc": "韓国味噌で野菜や豆腐を煮込む鍋"
+  },
+  {
+    "id": "jari-mulhoe",
+    "slugs": [
+      "jari-mulhoe"
+    ],
+    "ko": "자리물회",
+    "romaja": "jarimulhoe",
+    "kana": "チャリムルフェ",
+    "basis": "phonetic",
+    "note": "日本語での定着表記を確認できず、韓国語の発音をカタカナにした。",
+    "desc": "済州のスズメダイを味噌ダレの冷たいスープで食べる刺身"
+  },
+  {
+    "id": "memil-jeonbyeong",
+    "slugs": [
+      "memil-jeonbyeong"
+    ],
+    "ko": "메밀전병",
+    "romaja": "memiljeonbyeong",
+    "kana": "メミルチョンビョン",
+    "basis": "phonetic",
+    "note": "日本語での定着表記を確認できず、韓国語の発音をカタカナにした。",
+    "desc": "そば粉の薄い皮でキムチなどの具を巻いた江原道の料理"
+  },
+  {
+    "id": "memil-chongtteok",
+    "slugs": [
+      "memil-chongtteok"
+    ],
+    "ko": "메밀총떡",
+    "romaja": "memilchongtteok",
+    "kana": "メミルチョンットク",
+    "basis": "phonetic",
+    "note": "日本語での定着表記を確認できず、韓国語の発音をカタカナにした。",
+    "desc": "そば粉の皮に具を巻く江原道のそばの巻き餅"
+  },
+  {
+    "id": "gamja-ongsimi",
+    "slugs": [
+      "gamja-ongsimi"
+    ],
+    "ko": "감자옹심이",
+    "romaja": "gamjaongsimi",
+    "kana": "カムジャオンシミ",
+    "basis": "phonetic",
+    "note": "日本語での定着表記を確認できず、韓国語の発音をカタカナにした。",
+    "desc": "すりおろしたじゃがいもの団子を入れた江原道のスープ"
+  },
+  {
+    "id": "gamja-jeon",
+    "slugs": [
+      "gamja-jeon"
+    ],
+    "ko": "감자전",
+    "romaja": "gamjajeon",
+    "kana": "カムジャジョン",
+    "basis": "phonetic",
+    "note": "日本語での定着表記を確認できず、韓国語の発音をカタカナにした。",
+    "desc": "すりおろしたじゃがいもを薄く焼いた江原道のチヂミ"
+  },
+  {
+    "id": "jaecheop-guk",
+    "slugs": [
+      "jaecheop-guk"
+    ],
+    "ko": "재첩국",
+    "romaja": "jaecheopguk",
+    "kana": "チェチョプクク",
+    "basis": "phonetic",
+    "note": "日本語での定着表記を確認できず、韓国語の発音をカタカナにした。",
+    "desc": "淡水の小さな貝ヤマトシジミのあっさりスープ"
+  },
+  {
+    "id": "yukgaejang",
+    "slugs": [
+      "yukgaejang"
+    ],
+    "ko": "육개장",
+    "romaja": "yukgaejang",
+    "kana": "ユッケジャン",
+    "basis": "established",
+    "note": "https://delishkitchen.tv/articles/191 / https://macaro-ni.jp/63559 がユッケジャンの表記",
+    "desc": "牛肉とねぎ・わらびを煮込んだ辛い赤いスープ"
+  },
+  {
+    "id": "hwangtae-gui",
+    "slugs": [
+      "hwangtae-gui"
+    ],
+    "ko": "황태양념구이",
+    "romaja": "hwangtaeyangnyeomgui",
+    "kana": "ファンテヤンニョムグイ",
+    "basis": "phonetic",
+    "note": "日本語での定着表記を確認できず、韓国語の発音をカタカナにした。",
+    "desc": "干しスケトウダラを辛いタレで焼いた料理"
+  },
+  {
+    "id": "olgaengi-guk",
+    "slugs": [
+      "olgaengi-guk"
+    ],
+    "ko": "올갱이국",
+    "romaja": "olgaengiguk",
+    "kana": "オルゲンイグク",
+    "basis": "phonetic",
+    "note": "日本語での定着表記を確認できず、韓国語の発音をカタカナにした。",
+    "desc": "淡水の巻貝オルゲンイを入れた忠清道のスープ"
+  },
+  {
+    "id": "ganghwa-sunmu-kimchi",
+    "slugs": [
+      "ganghwa-sunmu-kimchi"
+    ],
+    "ko": "강화 순무김치",
+    "romaja": "ganghwasunmukimchi",
+    "kana": "カンファスンムキムチ",
+    "basis": "phonetic",
+    "note": "日本語での定着表記を確認できず、韓国語の発音をカタカナにした。",
+    "desc": "江華島産の小ぶりな蕪のキムチ"
+  },
+  {
+    "id": "dwaeji-gukbap",
+    "slugs": [
+      "dwaeji-gukbap"
+    ],
+    "ko": "돼지국밥",
+    "romaja": "dwaejigukbap",
+    "kana": "テジクッパ",
+    "basis": "established",
+    "note": "https://www.asoview.com/note/7643/ ほか日本の旅行サイトがテジクッパと表記",
+    "desc": "豚骨だしのスープにご飯を入れる釜山の名物"
+  },
+  {
+    "id": "andong-jjimdak",
+    "slugs": [
+      "andong-jjimdak"
+    ],
+    "ko": "안동찜닭",
+    "romaja": "andongjjimdak",
+    "kana": "アンドンチムタク",
+    "basis": "phonetic",
+    "note": "日本語での定着表記を確認できず、韓国語の発音をカタカナにした。",
+    "desc": "鶏肉と春雨・野菜を甘辛い醤油ダレで煮る安東の料理"
+  },
+  {
+    "id": "seolleongtang",
+    "slugs": [
+      "seolleongtang"
+    ],
+    "ko": "설렁탕",
+    "romaja": "seolleongtang",
+    "kana": "ソルロンタン",
+    "basis": "established",
+    "note": "https://delishkitchen.tv/articles/2145 / https://macaro-ni.jp/111338 がソルロンタンの表記",
+    "desc": "牛骨と牛バラ肉を長時間煮出した白濁スープ"
+  },
+  {
+    "id": "bossam-kimchi",
+    "slugs": [
+      "bossam-kimchi"
+    ],
+    "ko": "보쌈김치",
+    "romaja": "bossamkimchi",
+    "kana": "ポッサムキムチ",
+    "basis": "established",
+    "note": "https://macaro-ni.jp/72216 / https://delishkitchen.tv/articles/2037 / https://allabout.co.jp/gm/gc/224675 がポッサムキムチの表記",
+    "desc": "具を白菜で包んだ開城発祥の豪華なキムチ"
+  },
+  {
+    "id": "dubu-duruchigi",
+    "slugs": [
+      "dubu-duruchigi"
+    ],
+    "ko": "두부두루치기",
+    "romaja": "dubuduruchigi",
+    "kana": "トゥブトゥルチギ",
+    "basis": "phonetic",
+    "note": "日本語での定着表記を確認できず、韓国語の発音をカタカナにした。",
+    "desc": "豆腐と豚肉を辛いタレで炒め煮にした大田の料理"
+  },
+  {
+    "id": "gungjung-tteokbokki",
+    "slugs": [
+      "gungjung-tteokbokki"
+    ],
+    "ko": "궁중떡볶이",
+    "romaja": "gungjungtteokbokki",
+    "kana": "クンジュントッポッキ",
+    "basis": "phonetic",
+    "note": "日本語での定着表記を確認できず、韓国語の発音をカタカナにした。",
+    "desc": "醤油ベースで牛肉と野菜を炒めた宮廷風のトッポッキ"
+  },
+  {
+    "id": "dongnae-pajeon",
+    "slugs": [
+      "dongnae-pajeon"
+    ],
+    "ko": "동래파전",
+    "romaja": "dongnaepajeon",
+    "kana": "トンネパジョン",
+    "basis": "phonetic",
+    "note": "日本語での定着表記を確認できず、韓国語の発音をカタカナにした。",
+    "desc": "細ねぎの上に海鮮をのせて焼く釜山・東莱のチヂミ"
+  },
+  {
+    "id": "kkomak-bibimbap",
+    "slugs": [
+      "kkomak-bibimbap"
+    ],
+    "ko": "꼬막비빔밥",
+    "romaja": "kkomakbibimbap",
+    "kana": "コマクビビンバ",
+    "basis": "phonetic",
+    "note": "日本語での定着表記を確認できず、韓国語の発音をカタカナにした。",
+    "desc": "ゆでたコマク貝を薬味ダレで和えてご飯にのせたもの"
+  },
+  {
+    "id": "okdom-gui",
+    "slugs": [
+      "okdom-gui"
+    ],
+    "ko": "옥돔구이",
+    "romaja": "okdomgui",
+    "kana": "オクトムグイ",
+    "basis": "phonetic",
+    "note": "日本語での定着表記を確認できず、韓国語の発音をカタカナにした。",
+    "desc": "半乾燥したアマダイのねぎ油焼き"
+  },
+  {
+    "id": "hongeo-muchim",
+    "slugs": [
+      "hongeo-muchim"
+    ],
+    "ko": "홍어무침",
+    "romaja": "hongeomuchim",
+    "kana": "ホンオムチム",
+    "basis": "phonetic",
+    "note": "日本語での定着表記を確認できず、韓国語の発音をカタカナにした。",
+    "desc": "ガンギエイの刺身とミナリの甘酸っぱい辛い和え物"
+  },
+  {
+    "id": "chungmu-gimbap",
+    "slugs": [
+      "chungmu-gimbap"
+    ],
+    "ko": "충무김밥",
+    "romaja": "chungmugimbap",
+    "kana": "チュンムキンパ",
+    "basis": "phonetic",
+    "note": "日本語での定着表記を確認できず、韓国語の発音をカタカナにした。",
+    "desc": "具なしの細いのり巻きにイカの和え物と大根キムチを添える統営の料理"
+  },
+  {
+    "id": "jeonju-kongnamul-gukbap",
+    "slugs": [
+      "jeonju-kongnamul-gukbap"
+    ],
+    "ko": "전주콩나물국밥",
+    "romaja": "jeonjukongnamulgukbap",
+    "kana": "チョンジュコンナムルクッパ",
+    "basis": "established",
+    "note": "コンナムルクッパは https://mom-mom.net / https://www.asoview.com/note/7720/ などで定着表記。頭に地名の全州（チョンジュ）を付けた形",
+    "desc": "豆もやしを塩辛で味付けした全州のスープご飯"
+  },
+  {
+    "id": "damyang-tteokgalbi",
+    "slugs": [
+      "damyang-tteokgalbi"
+    ],
+    "ko": "담양떡갈비",
+    "romaja": "damyangtteokgalbi",
+    "kana": "タミャントッカルビ",
+    "basis": "phonetic",
+    "note": "日本語での定着表記を確認できず、韓国語の発音をカタカナにした。",
+    "desc": "牛カルビ肉を叩いて骨に付けて焼く潭陽名物"
+  },
+  {
+    "id": "miyeok-guk",
+    "slugs": [
+      "miyeok-guk"
+    ],
+    "ko": "미역국",
+    "romaja": "miyeokguk",
+    "kana": "ミヨックク",
+    "basis": "phonetic",
+    "note": "日本語での定着表記を確認できず、韓国語の発音をカタカナにした。",
+    "desc": "牛肉とわかめをごま油で炒めて煮る汁物"
+  },
+  {
+    "id": "dotori-muk",
+    "slugs": [
+      "dotori-muk"
+    ],
+    "ko": "도토리묵",
+    "romaja": "dotorimuk",
+    "kana": "トトリムク",
+    "basis": "phonetic",
+    "note": "日本語での定着表記を確認できず、韓国語の発音をカタカナにした。",
+    "desc": "どんぐり粉を煮固めたぷるんとした食べ物"
+  },
+  {
+    "id": "eojuk",
+    "slugs": [
+      "eojuk"
+    ],
+    "ko": "어죽",
+    "romaja": "eojuk",
+    "kana": "オジュク",
+    "basis": "phonetic",
+    "note": "日本語での定着表記を確認できず、韓国語の発音をカタカナにした。",
+    "desc": "川魚を煮てほぐし、素麺と煮込んだ辛い汁料理"
+  },
+  {
+    "id": "andong-sikhye",
+    "slugs": [
+      "andong-sikhye"
+    ],
+    "ko": "안동식혜",
+    "romaja": "andongsikhye",
+    "kana": "アンドンシッケ",
+    "basis": "phonetic",
+    "note": "日本語での定着表記を確認できず、韓国語の発音をカタカナにした。",
+    "desc": "餅米と大根を麦芽水で発酵させる安東の赤い甘酒風飲料"
+  },
+  {
+    "id": "dolsan-gat-kimchi",
+    "slugs": [
+      "dolsan-gat-kimchi"
+    ],
+    "ko": "돌산갓김치",
+    "romaja": "dolsangatkimchi",
+    "kana": "トルサンカッキムチ",
+    "basis": "phonetic",
+    "note": "日本語での定着表記を確認できず、韓国語の発音をカタカナにした。",
+    "desc": "麗水・突山産のからし菜のキムチ"
+  },
+  {
+    "id": "hanchi-mulhoe",
+    "slugs": [
+      "hanchi-mulhoe"
+    ],
+    "ko": "한치물회",
+    "romaja": "hanchimulhoe",
+    "kana": "ハンチムルフェ",
+    "basis": "phonetic",
+    "note": "日本語での定着表記を確認できず、韓国語の発音をカタカナにした。",
+    "desc": "ヤリイカの刺身を味噌入りの冷たいスープで食べる済州の料理"
+  },
+  {
+    "id": "joraengi-tteokguk",
+    "slugs": [
+      "joraengi-tteokguk"
+    ],
+    "ko": "조랭이떡국",
+    "romaja": "joraengitteokguk",
+    "kana": "チョレンイトックク",
+    "basis": "phonetic",
+    "note": "日本語での定着表記を確認できず、韓国語の発音をカタカナにした。",
+    "desc": "繭形の餅を入れた開城のお正月のスープ"
+  },
+  {
+    "id": "jeonju-bibimbap",
+    "slugs": [
+      "jeonju-bibimbap"
+    ],
+    "ko": "전주비빔밥",
+    "romaja": "jeonjubibimbap",
+    "kana": "チョンジュビビンバ",
+    "basis": "phonetic",
+    "note": "日本語での定着表記を確認できず、韓国語の発音をカタカナにした。",
+    "desc": "牛だしで炊いたご飯にナムルと牛肉をのせる全州の郷土料理"
+  }
 ]

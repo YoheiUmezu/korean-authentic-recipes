@@ -79,15 +79,15 @@ async function session(name, viewport) {
   await overflowCheck(page, `${name} detail`);
   report.push(`${name}: expanded recipe = ${slug}`);
 
-  // 4) dish-name search in katakana / hiragana / Hangul all find キムチチゲ
+  // 4) dish-name search in katakana / hiragana / Hangul all find チョンジュビビンバ
   await page.evaluate(() => window.scrollTo(0, 0));
   await page.locator('#clear-all').click().catch(() => {});
   if (viewport.width < 700) await page.locator('#filters summary').click().catch(() => {});
-  for (const q of ['キムチ', 'きむち', '김치']) {
+  for (const q of ['ビビンバ', 'びびんば', '비빔밥']) {
     await page.locator('#f-name').fill(q);
     await page.waitForTimeout(250);
-    const hit = await page.locator('.card[data-slug="kimchi-jjigae"]').count();
-    report.push(`${name}: name search "${q}" → kimchi-jjigae ${hit ? 'found' : 'MISSING'}`);
+    const hit = await page.locator('.card[data-slug="jeonju-bibimbap"]').count();
+    report.push(`${name}: name search "${q}" → jeonju-bibimbap ${hit ? 'found' : 'MISSING'}`);
     if (!hit) problems.push(`name search "${q}" at ${name}`);
   }
   await page.locator('#f-name').fill('');
@@ -112,16 +112,20 @@ async function session(name, viewport) {
 
   // image fallback chain
   if (name === 'desktop') {
-    const p2 = await ctx.newPage();
+    // fresh context: photos already loaded by the pages above would otherwise come from the browser cache and bypass the route
+    const ctx2 = await browser.newContext({ viewport, locale: 'ja-JP' });
+    const p2 = await ctx2.newPage();
     await p2.route('**/korean/recipes/**', (r) => r.abort());
     await p2.goto(base, { waitUntil: 'networkidle' });
     await p2.waitForSelector('html[data-ready="true"]');
-    await p2.waitForTimeout(500);
+    // images are lazy: bring the first three into view so their (blocked) request fires and the fallback swap happens
+    await p2.evaluate(() => document.querySelectorAll('.card__media img')[2]?.scrollIntoView());
+    await p2.waitForFunction(() => [...document.querySelectorAll('.card__media img')].slice(0, 3).every((i) => /\/korean\/fallbacks\//.test(i.currentSrc)), null, { timeout: 4000 }).catch(() => {});
     const srcs = await p2.evaluate(() => [...document.querySelectorAll('.card__media img')].slice(0, 3).map((i) => i.currentSrc));
     const okFb = srcs.length > 0 && srcs.every((s) => /\/korean\/fallbacks\/[a-z-]+\.webp$/.test(s));
     report.push(`fallback check (recipe images blocked): ${okFb ? 'OK ' : 'FAILED '}${srcs.join(', ')}`);
     if (!okFb) problems.push('image fallback chain failed');
-    await p2.close();
+    await ctx2.close();
   }
   for (const l of logs.filter((x) => !/korean\/recipes\//.test(x))) problems.push(`${name}: ${l}`);
   report.push(`${name}: console/network problems: ${logs.filter((x) => !/korean\/recipes\//.test(x)).length}`);

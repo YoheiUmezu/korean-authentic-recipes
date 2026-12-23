@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Writes title_kana + title_ja ("カタカナ読み（日本語の説明）") into data/collected and data/source from data/title-readings.json.
+// Writes title_kana + title_ja ("カタカナ読み（日本語の説明）") into data/collected from data/title-readings.json.
 // The table is the single place where a reading is decided; re-running is idempotent. Records of 99-excluded-samples.json are
 // filter fixtures (never reach the app) and are left untouched. The table's `ko` must equal the record's title_ko.
 import fs from 'node:fs';
@@ -15,7 +15,8 @@ for (const g of table) for (const s of g.slugs) {
 const used = new Set();
 const missing = [];
 const mismatched = [];
-for (const dir of ['collected', 'source']) {
+// Production only: data/source holds test fixtures whose titles are already written in the files.
+for (const dir of ['collected']) {
   const d = path.join(ROOT, 'data', dir);
   if (!fs.existsSync(d)) continue;
   for (const f of fs.readdirSync(d).filter((x) => x.endsWith('.json')).sort()) {
