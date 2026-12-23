@@ -1,0 +1,31 @@
+{
+  "name": "korean-authentic-recipes",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "韓国料理辞典 — 本場の韓国伝統レシピ＆食材逆引き",
+  "engines": { "node": ">=22.13" },
+  "scripts": {
+    "extract": "node pipeline/cli.mjs extract",
+    "pipeline": "node pipeline/cli.mjs all",
+    "validate": "node pipeline/cli.mjs validate",
+    "media": "node media/generate.mjs",
+    "media:upload:dry": "node media/upload-r2.mjs --dry-run",
+    "collect:dry": "node collector/src/collect.mjs --dry-run --skip-vpn",
+    "test": "node --test --test-concurrency=1 tests/*.test.mjs",
+    "web:build": "vite build web",
+    "web:dev": "vite web",
+    "screenshots": "node scripts/screenshots.mjs",
+    "pwa:icons": "node scripts/make-icons.mjs",
+    "pwa:check": "node scripts/pwa-check.mjs",
+    "titles": "node scripts/apply-titles.mjs && node scripts/build-titles-doc.mjs",
+    "all": "bash scripts/run-all.sh"
+  },
+  "dependencies": {
+    "@aws-sdk/client-s3": "^3.1194.0",
+    "cheerio": "^1.2.0",
+    "playwright": "^1.66.1",
+    "sharp": "^0.35.6"
+  },
+  "devDependencies": { "vite": "^8.4.5" }
+}

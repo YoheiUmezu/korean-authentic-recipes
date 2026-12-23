@@ -1,0 +1,21 @@
+{
+  "name": "韓国料理辞典",
+  "short_name": "韓国料理辞典",
+  "description": "手持ちの食材から引く、伝統の韓国料理レシピ。食材逆引き辞典。",
+  "lang": "ja",
+  "dir": "ltr",
+  "id": "/",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "theme_color": "#ecebe4",
+  "background_color": "#ecebe4",
+  "categories": ["food", "lifestyle", "reference"],
+  "icons": [
+    { "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/icons/maskable-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable" },
+    { "src": "/icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

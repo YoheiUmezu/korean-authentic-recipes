@@ -1,0 +1,79 @@
+# One-off collection. Nothing here runs on a schedule; start it by hand and stop it afterwards.
+# NOT RUN at the current stage (sample data only) — see docs/pre-live-checklist.md.
+#
+# The compose project name is fixed to "korean-recipes": containers, networks and volumes are all prefixed korean-recipes-*
+# and labelled project=korean-recipes, so scripts/cleanup-docker.sh can remove exactly this project and nothing else.
+#
+# Mode (a) — host NordVPN (South Korea) is connected first; the container egresses through the host's route.
+#   docker compose -f collector/docker-compose.yml --profile host run --rm collector-host
+#
+# Mode (b) — a gluetun container holds the NordVPN WireGuard (NordLynx) tunnel; the collector shares ITS network namespace
+#            (network_mode: service:gluetun). The host's routes, default gateway and Tailscale are never touched.
+#   eval "$(node collector/fetch-nord-kr-peer.mjs --export)"   # live KR peer (public info only)
+#   the WireGuard private key must be in the shell environment (or collector/.env, gitignored)
+#   docker compose -f collector/docker-compose.yml --profile gluetun up --abort-on-container-exit collector-gluetun
+#   docker compose -f collector/docker-compose.yml --profile gluetun down
+#
+# In both modes the collector verifies the egress country == KR (collector/src/vpn-check.mjs) BEFORE any request and aborts otherwise.
+# Offline smoke test of the container (no VPN, no network): add  --dry-run --skip-vpn  to the run command.
+name: korean-recipes
+
+x-collector: &collector
+  build: { context: . }
+  image: korean-recipes-collector:local
+  labels:
+    project: korean-recipes
+  volumes:
+    - ../raw:/data/raw
+    - ./seeds.txt:/app/seeds.txt:ro
+  environment:
+    COLLECT_DELAY_MS: ${COLLECT_DELAY_MS:-5000}
+    COLLECT_JITTER_MS: ${COLLECT_JITTER_MS:-2500}
+    COLLECT_LIMIT: ${COLLECT_LIMIT:-}
+  restart: "no"
+  init: true
+  read_only: false
+  security_opt: ["no-new-privileges:true"]
+
+services:
+  # ---- mode (a): host NordVPN ----
+  collector-host:
+    <<: *collector
+    container_name: korean-recipes-collector-host
+    profiles: ["host"]
+
+  # ---- mode (b): gluetun + NordVPN WireGuard ----
+  gluetun:
+    image: qmcgaw/gluetun:v3          # shared third-party image: cleanup-docker.sh never removes it
+    container_name: korean-recipes-gluetun
+    labels:
+      project: korean-recipes
+    profiles: ["gluetun"]
+    cap_add: [NET_ADMIN]
+    devices: ["/dev/net/tun:/dev/net/tun"]
+    env_file:
+      - path: .env              # optional: gitignored file (see .env.example); shell env works without it
+        required: false
+    environment:
+      WIREGUARD_PRIVATE_KEY: ${WIREGUARD_PRIVATE_KEY:-}   # passed through from the shell environment; never written to a tracked file
+      # Custom WireGuard pinned to a LIVE South Korea peer from NordVPN's public API:
+      #   eval "$(node collector/fetch-nord-kr-peer.mjs --export)"
+      VPN_SERVICE_PROVIDER: ${VPN_SERVICE_PROVIDER:-custom}
+      VPN_TYPE: wireguard
+      VPN_ENDPOINT_IP: ${VPN_ENDPOINT_IP:-}
+      VPN_ENDPOINT_PORT: ${VPN_ENDPOINT_PORT:-51820}
+      WIREGUARD_PUBLIC_KEY: ${WIREGUARD_PUBLIC_KEY:-}
+      WIREGUARD_ADDRESSES: ${WIREGUARD_ADDRESSES:-10.5.0.2/32}
+      WIREGUARD_MTU: ${WIREGUARD_MTU:-1320}
+      TZ: Asia/Seoul
+    restart: "no"
+    # no published ports: the collector does not need inbound traffic
+
+  collector-gluetun:
+    <<: *collector
+    container_name: korean-recipes-collector-gluetun
+    profiles: ["gluetun"]
+    network_mode: "service:gluetun"
+    depends_on:
+      gluetun:
+        condition: service_healthy

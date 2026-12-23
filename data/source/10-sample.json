@@ -1,0 +1,1177 @@
+[
+  {
+    "slug": "seolleongtang",
+    "title_ko": "설렁탕",
+    "province": "seoul",
+    "category": "guk-tang",
+    "region_basis": "サンプル: 一般にソウルの代表的な料理として紹介される。出典は未確認（収集物ではない）",
+    "data_status": "sample",
+    "source_url": null,
+    "source_name": "自作サンプル（一般知識で記述・未収集・未検証）",
+    "source_tier": "blog",
+    "text_ko": "소뼈와 양지를 오래 고아 뽀얗게 우려낸 서울의 전통 국밥이다.",
+    "text_ja": "牛骨と牛バラ肉を長時間煮出して白く濁らせた、ソウルの伝統的なスープご飯。",
+    "ingredients": [
+      {
+        "name": "사골",
+        "required": true,
+        "amount_label": "1kg"
+      },
+      {
+        "name": "양지",
+        "required": true,
+        "amount_label": "300g"
+      },
+      {
+        "name": "대파",
+        "required": true,
+        "amount_label": "2本"
+      },
+      {
+        "name": "소금",
+        "required": true,
+        "amount_label": "適量"
+      },
+      {
+        "name": "밥",
+        "required": true,
+        "amount_label": "2膳"
+      },
+      {
+        "name": "마늘",
+        "required": false,
+        "amount_label": "4かけ"
+      },
+      {
+        "name": "후추",
+        "required": false,
+        "amount_label": "少々"
+      },
+      {
+        "name": "소면",
+        "required": false,
+        "amount_label": "100g"
+      }
+    ],
+    "steps": [
+      {
+        "ja": "牛骨を冷水に数時間浸けて血抜きし、一度ゆでこぼす。",
+        "ko": "사골은 찬물에 담가 핏물을 빼고 한 번 끓여 물을 버린다."
+      },
+      {
+        "ja": "新しい水に骨と牛バラ肉を入れ、弱火で数時間煮出す。",
+        "ko": "새 물에 사골과 양지를 넣고 약한 불에서 몇 시간 푹 고아 낸다."
+      },
+      {
+        "ja": "肉を取り出して薄切りにし、スープは白く濁るまでさらに煮る。",
+        "ko": "고기는 건져 얇게 썰고, 국물은 뽀얗게 우러날 때까지 더 끓인다."
+      },
+      {
+        "ja": "器にご飯と肉を盛り、熱いスープを注いで、ねぎ・塩・こしょうで味を整える。",
+        "ko": "그릇에 밥과 고기를 담고 뜨거운 국물을 부은 뒤 대파, 소금, 후추로 간을 맞춘다."
+      }
+    ],
+    "notes_alt": [],
+    "title_kana": "ソルロンタン",
+    "title_ja": "ソルロンタン（牛骨と牛バラ肉を長時間煮出した白濁スープのご飯もの）"
+  },
+  {
+    "slug": "suwon-galbi",
+    "title_ko": "수원갈비",
+    "province": "gyeonggi",
+    "category": "gui-jjim-jorim",
+    "region_basis": "サンプル: 水原（京畿道）の名物として広く知られる。出典は未確認（収集物ではない）",
+    "data_status": "sample",
+    "source_url": null,
+    "source_name": "自作サンプル（一般知識で記述・未収集・未検証）",
+    "source_tier": "blog",
+    "text_ko": "수원의 향토음식으로 알려진 양념 소갈비구이다.",
+    "text_ja": "水原の郷土料理として知られる、タレ漬けの牛カルビ焼き。",
+    "ingredients": [
+      {
+        "name": "소갈비",
+        "required": true,
+        "amount_label": "1kg"
+      },
+      {
+        "name": "간장",
+        "required": true,
+        "amount_label": "1/2カップ"
+      },
+      {
+        "name": "설탕",
+        "required": true,
+        "amount_label": "大さじ3"
+      },
+      {
+        "name": "배",
+        "required": true,
+        "amount_label": "1/2個"
+      },
+      {
+        "name": "마늘",
+        "required": true,
+        "amount_label": "6かけ"
+      },
+      {
+        "name": "참기름",
+        "required": true,
+        "amount_label": "大さじ2"
+      },
+      {
+        "name": "대파",
+        "required": false,
+        "amount_label": "1本"
+      },
+      {
+        "name": "후추",
+        "required": false,
+        "amount_label": "少々"
+      }
+    ],
+    "steps": [
+      {
+        "ja": "カルビを冷水に30分ほど浸けて血抜きし、水気を拭く。",
+        "ko": "갈비는 찬물에 30분쯤 담가 핏물을 빼고 물기를 닦는다."
+      },
+      {
+        "ja": "醤油・砂糖・すりおろした梨・にんにく・ごま油を混ぜてタレを作る。",
+        "ko": "간장, 설탕, 간 배, 다진 마늘, 참기름을 섞어 양념장을 만든다."
+      },
+      {
+        "ja": "カルビにタレをもみ込み、冷蔵庫で数時間以上寝かせる。",
+        "ko": "갈비에 양념을 고루 버무려 냉장고에서 몇 시간 이상 재운다."
+      },
+      {
+        "ja": "熱した網かフライパンで両面をこんがり焼き、ねぎをのせる。",
+        "ko": "달군 석쇠나 팬에 앞뒤로 노릇하게 굽고 대파를 올린다."
+      }
+    ],
+    "notes_alt": [
+      "梨がなければ、りんごのすりおろしで代用する人もいる（本来の手順ではない）。"
+    ],
+    "title_kana": "スウォンカルビ",
+    "title_ja": "スウォンカルビ（水原名物の、タレに漬けた牛カルビ焼き）"
+  },
+  {
+    "slug": "pyeongyang-naengmyeon",
+    "title_ko": "평양냉면",
+    "province": "pyeongan",
+    "category": "myeon",
+    "region_basis": "サンプル: 平壌（平安道）の名物麺。現在は韓国各地で食べられるため『北部由来』に分類。出典は未確認（収集物ではない）",
+    "data_status": "sample",
+    "source_url": null,
+    "source_name": "自作サンプル（一般知識で記述・未収集・未検証）",
+    "source_tier": "blog",
+    "text_ko": "메밀로 만든 면을 차가운 육수에 말아 먹는 평양의 전통 냉면이다.",
+    "text_ja": "そば粉の麺を冷たいスープに入れる、平壌の伝統的な冷麺。",
+    "ingredients": [
+      {
+        "name": "냉면 사리",
+        "required": true,
+        "amount_label": "2玉"
+      },
+      {
+        "name": "양지",
+        "required": true,
+        "amount_label": "300g"
+      },
+      {
+        "name": "무",
+        "required": true,
+        "amount_label": "1/4本"
+      },
+      {
+        "name": "오이",
+        "required": true,
+        "amount_label": "1/2本"
+      },
+      {
+        "name": "소금",
+        "required": true,
+        "amount_label": "適量"
+      },
+      {
+        "name": "국간장",
+        "required": true,
+        "amount_label": "大さじ1"
+      },
+      {
+        "name": "배",
+        "required": false,
+        "amount_label": "1/4個"
+      },
+      {
+        "name": "달걀",
+        "required": false,
+        "amount_label": "1個"
+      },
+      {
+        "name": "식초",
+        "required": false,
+        "amount_label": "適量"
+      },
+      {
+        "name": "겨자",
+        "required": false,
+        "amount_label": "適量"
+      }
+    ],
+    "steps": [
+      {
+        "ja": "牛バラ肉を大根・ねぎとゆでて、冷ましてから脂を取り除いたスープを作る。",
+        "ko": "양지를 무, 대파와 함께 삶아 식힌 뒤 기름기를 걷어 낸 육수를 만든다."
+      },
+      {
+        "ja": "スープを塩と汁用醤油で薄めに味付けし、冷蔵庫でよく冷やす。",
+        "ko": "육수는 소금과 국간장으로 심심하게 간을 하고 냉장고에서 차갑게 식힌다."
+      },
+      {
+        "ja": "麺を表示どおりにゆで、冷水でもみ洗いして水気を切る。",
+        "ko": "면은 삶아 찬물에 비벼 씻은 뒤 물기를 뺀다."
+      },
+      {
+        "ja": "器に麺を入れて冷たいスープを注ぎ、牛肉・きゅうり・梨・卵をのせて、好みで酢とからしを添える。",
+        "ko": "그릇에 면을 담고 차가운 육수를 부은 다음 고기, 오이, 배, 달걀을 얹고 식초와 겨자를 곁들인다."
+      }
+    ],
+    "notes_alt": [],
+    "title_kana": "ピョンヤンネンミョン",
+    "title_ja": "ピョンヤンネンミョン（そば粉の麺を冷たい牛スープで食べる平壌の冷麺）"
+  },
+  {
+    "slug": "makguksu",
+    "title_ko": "막국수",
+    "province": "gangwon",
+    "category": "myeon",
+    "region_basis": "サンプル: 江原道（春川・寧越など）の名物として広く知られる。出典は未確認（収集物ではない）",
+    "data_status": "sample",
+    "source_url": null,
+    "source_name": "自作サンプル（一般知識で記述・未収集・未検証）",
+    "source_tier": "blog",
+    "text_ko": "메밀 면을 양념장에 비벼 먹는 강원도의 향토음식이다.",
+    "text_ja": "そば粉の麺をタレで和える、江原道の郷土料理。",
+    "ingredients": [
+      {
+        "name": "막국수 면",
+        "required": true,
+        "amount_label": "2人分"
+      },
+      {
+        "name": "간장",
+        "required": true,
+        "amount_label": "大さじ3"
+      },
+      {
+        "name": "고춧가루",
+        "required": true,
+        "amount_label": "大さじ1"
+      },
+      {
+        "name": "식초",
+        "required": true,
+        "amount_label": "大さじ1"
+      },
+      {
+        "name": "마늘",
+        "required": true,
+        "amount_label": "1かけ"
+      },
+      {
+        "name": "오이",
+        "required": true,
+        "amount_label": "1/2本"
+      },
+      {
+        "name": "참기름",
+        "required": false,
+        "amount_label": "小さじ1"
+      },
+      {
+        "name": "달걀",
+        "required": false,
+        "amount_label": "1個"
+      },
+      {
+        "name": "깨",
+        "required": false,
+        "amount_label": "少々"
+      }
+    ],
+    "steps": [
+      {
+        "ja": "醤油・粉唐辛子・酢・おろしにんにくを混ぜてタレを作る。",
+        "ko": "간장, 고춧가루, 식초, 다진 마늘을 섞어 양념장을 만든다."
+      },
+      {
+        "ja": "麺をたっぷりの湯でゆでて、冷水でぬめりを洗い落とし、水気をよく切る。",
+        "ko": "면은 끓는 물에 삶아 찬물에 여러 번 헹구고 물기를 꼭 짠다."
+      },
+      {
+        "ja": "麺にタレとごま油を加えて和え、きゅうりと半熟卵をのせ、ごまをふる。",
+        "ko": "면에 양념장과 참기름을 넣어 비비고 오이와 삶은 달걀을 올린 뒤 깨를 뿌린다."
+      }
+    ],
+    "notes_alt": [],
+    "title_kana": "マッククス",
+    "title_ja": "マッククス（そば粉の麺をタレで和える江原道の郷土麺）"
+  },
+  {
+    "slug": "gamja-ongsimi",
+    "title_ko": "감자옹심이",
+    "province": "gangwon",
+    "category": "guk-tang",
+    "region_basis": "サンプル: 江原道の郷土料理として広く知られる。出典は未確認（収集物ではない）",
+    "data_status": "sample",
+    "source_url": null,
+    "source_name": "自作サンプル（一般知識で記述・未収集・未検証）",
+    "source_tier": "blog",
+    "text_ko": "감자를 갈아 만든 새알심을 멸치 육수에 끓이는 강원도의 전통 음식이다.",
+    "text_ja": "すりおろしたじゃがいもの団子を煮干しだしで煮る、江原道の伝統的な汁物。",
+    "ingredients": [
+      {
+        "name": "감자",
+        "required": true,
+        "amount_label": "4個"
+      },
+      {
+        "name": "멸치육수",
+        "required": true,
+        "amount_label": "800ml"
+      },
+      {
+        "name": "국간장",
+        "required": true,
+        "amount_label": "大さじ1"
+      },
+      {
+        "name": "소금",
+        "required": true,
+        "amount_label": "適量"
+      },
+      {
+        "name": "애호박",
+        "required": false,
+        "amount_label": "1/3個"
+      },
+      {
+        "name": "대파",
+        "required": false,
+        "amount_label": "1/2本"
+      },
+      {
+        "name": "마늘",
+        "required": false,
+        "amount_label": "1かけ"
+      }
+    ],
+    "steps": [
+      {
+        "ja": "じゃがいもをすりおろし、水分と沈んだでんぷんを分けて、水分を捨てる。",
+        "ko": "감자를 곱게 갈아 물기를 짜고 가라앉은 전분은 따로 둔다."
+      },
+      {
+        "ja": "すりおろしにでんぷんと塩少々を混ぜ、一口大の団子に丸める。",
+        "ko": "간 감자에 전분과 소금을 조금 섞어 한입 크기의 옹심이로 빚는다."
+      },
+      {
+        "ja": "煮干しだしを煮立てて、汁用醤油と塩で味を整え、ズッキーニを入れる。",
+        "ko": "멸치 육수를 끓여 국간장과 소금으로 간을 하고 애호박을 넣는다."
+      },
+      {
+        "ja": "団子を入れ、浮き上がってきたらねぎを加えてひと煮立ちさせる。",
+        "ko": "옹심이를 넣고 떠오르면 대파를 넣어 한소끔 더 끓인다."
+      }
+    ],
+    "notes_alt": [],
+    "title_kana": "カムジャオンシミ",
+    "title_ja": "カムジャオンシミ（すりおろしじゃがいもの団子を煮干しだしで煮る江原道の汁物）"
+  },
+  {
+    "slug": "olgaengi-guk",
+    "title_ko": "올갱이국",
+    "province": "chungbuk",
+    "category": "guk-tang",
+    "region_basis": "サンプル: 忠清北道の郷土料理として知られる（川の巻貝を使う）。出典は未確認（収集物ではない）",
+    "data_status": "sample",
+    "source_url": null,
+    "source_name": "自作サンプル（一般知識で記述・未収集・未検証）",
+    "source_tier": "blog",
+    "text_ko": "올갱이를 된장 국물에 끓여 부추를 넣는 충북의 향토음식이다.",
+    "text_ja": "カワニナを味噌仕立てで煮てニラを加える、忠清北道の郷土料理。",
+    "ingredients": [
+      {
+        "name": "올갱이",
+        "required": true,
+        "amount_label": "300g"
+      },
+      {
+        "name": "된장",
+        "required": true,
+        "amount_label": "大さじ2"
+      },
+      {
+        "name": "부추",
+        "required": true,
+        "amount_label": "ひとつかみ"
+      },
+      {
+        "name": "마늘",
+        "required": true,
+        "amount_label": "1かけ"
+      },
+      {
+        "name": "들깨가루",
+        "required": false,
+        "amount_label": "大さじ2"
+      },
+      {
+        "name": "청양고추",
+        "required": false,
+        "amount_label": "1本"
+      }
+    ],
+    "steps": [
+      {
+        "ja": "カワニナを水で何度も洗い、砂を吐かせてから、ゆでて身を取り出す。",
+        "ko": "올갱이는 깨끗이 씻어 해감한 뒤 삶아서 살을 발라낸다."
+      },
+      {
+        "ja": "貝のゆで汁に味噌を溶き、にんにくを加えて煮立てる。",
+        "ko": "올갱이 삶은 물에 된장을 풀고 마늘을 넣어 끓인다."
+      },
+      {
+        "ja": "身を戻し入れて煮て、最後にニラを加えて火を止める。",
+        "ko": "올갱이 살을 넣어 끓이다가 마지막에 부추를 넣고 불을 끈다."
+      }
+    ],
+    "notes_alt": [],
+    "title_kana": "オルゲンイグク",
+    "title_ja": "オルゲンイグク（カワニナを味噌仕立てで煮てニラを加える忠清北道の汁物）"
+  },
+  {
+    "slug": "jeonju-bibimbap",
+    "title_ko": "전주비빔밥",
+    "province": "jeonbuk",
+    "category": "bap-juk",
+    "region_basis": "サンプル: 料理名に地名（全州）を含み、全羅北道の名物として広く知られる。出典は未確認（収集物ではない）",
+    "data_status": "sample",
+    "source_url": null,
+    "source_name": "自作サンプル（一般知識で記述・未収集・未検証）",
+    "source_tier": "blog",
+    "text_ko": "전주의 전통 음식으로, 콩나물과 여러 나물을 밥 위에 올려 고추장에 비벼 먹는다.",
+    "text_ja": "全州の伝統料理で、もやしや各種ナムルをご飯にのせ、コチュジャンで混ぜて食べる。",
+    "ingredients": [
+      {
+        "name": "밥",
+        "required": true,
+        "amount_label": "2膳"
+      },
+      {
+        "name": "콩나물",
+        "required": true,
+        "amount_label": "150g"
+      },
+      {
+        "name": "시금치",
+        "required": true,
+        "amount_label": "1束"
+      },
+      {
+        "name": "당근",
+        "required": true,
+        "amount_label": "1/2本"
+      },
+      {
+        "name": "도라지",
+        "required": true,
+        "amount_label": "80g"
+      },
+      {
+        "name": "고추장",
+        "required": true,
+        "amount_label": "大さじ2"
+      },
+      {
+        "name": "참기름",
+        "required": true,
+        "amount_label": "大さじ1"
+      },
+      {
+        "name": "달걀",
+        "required": true,
+        "amount_label": "2個"
+      },
+      {
+        "name": "소고기",
+        "required": false,
+        "amount_label": "100g"
+      },
+      {
+        "name": "고사리",
+        "required": false,
+        "amount_label": "80g"
+      },
+      {
+        "name": "깨",
+        "required": false,
+        "amount_label": "少々"
+      }
+    ],
+    "steps": [
+      {
+        "ja": "もやし・ほうれん草・にんじん・トラジをそれぞれ下ごしらえし、ごま油と塩で和えてナムルにする。",
+        "ko": "콩나물, 시금치, 당근, 도라지를 각각 손질해 참기름과 소금으로 무쳐 나물을 만든다."
+      },
+      {
+        "ja": "牛肉は細切りにして醤油とごま油で下味をつけ、炒める。",
+        "ko": "소고기는 가늘게 썰어 간장과 참기름으로 양념해 볶는다."
+      },
+      {
+        "ja": "器に温かいご飯を盛り、ナムルと牛肉を彩りよく並べ、卵黄をのせる。",
+        "ko": "그릇에 따뜻한 밥을 담고 나물과 고기를 색 맞춰 올린 뒤 달걀노른자를 얹는다."
+      },
+      {
+        "ja": "コチュジャンとごま油を添え、全体をよく混ぜて食べる。",
+        "ko": "고추장과 참기름을 곁들여 골고루 비벼 먹는다."
+      }
+    ],
+    "notes_alt": [],
+    "title_kana": "チョンジュビビンバ",
+    "title_ja": "チョンジュビビンバ（全州伝統のナムルをのせて混ぜるビビンバ）"
+  },
+  {
+    "slug": "kkomak-muchim",
+    "title_ko": "꼬막무침",
+    "province": "jeonnam",
+    "category": "jeon-namul",
+    "region_basis": "サンプル: 全羅南道（筏橋など）の名産の貝を使う料理として知られる。出典は未確認（収集物ではない）",
+    "data_status": "sample",
+    "source_url": null,
+    "source_name": "自作サンプル（一般知識で記述・未収集・未検証）",
+    "source_tier": "blog",
+    "text_ko": "전남에서 많이 나는 꼬막을 삶아 양념장에 무친 향토 반찬이다.",
+    "text_ja": "全羅南道で多くとれるコマクをゆでて、薬味ダレで和えた郷土のおかず。",
+    "ingredients": [
+      {
+        "name": "꼬막",
+        "required": true,
+        "amount_label": "1kg"
+      },
+      {
+        "name": "간장",
+        "required": true,
+        "amount_label": "大さじ4"
+      },
+      {
+        "name": "고춧가루",
+        "required": true,
+        "amount_label": "大さじ2"
+      },
+      {
+        "name": "마늘",
+        "required": true,
+        "amount_label": "2かけ"
+      },
+      {
+        "name": "대파",
+        "required": true,
+        "amount_label": "1/2本"
+      },
+      {
+        "name": "참기름",
+        "required": true,
+        "amount_label": "大さじ1"
+      },
+      {
+        "name": "깨",
+        "required": false,
+        "amount_label": "少々"
+      },
+      {
+        "name": "청양고추",
+        "required": false,
+        "amount_label": "1本"
+      }
+    ],
+    "steps": [
+      {
+        "ja": "コマクを殻をこすり洗いし、塩水に浸けて砂を吐かせる。",
+        "ko": "꼬막은 껍데기를 문질러 씻고 소금물에 담가 해감한다."
+      },
+      {
+        "ja": "沸騰した湯に入れ、同じ方向に混ぜながら殻が開く直前に取り出す。",
+        "ko": "끓는 물에 넣고 한 방향으로 저으며 입이 벌어지기 직전에 건진다."
+      },
+      {
+        "ja": "醤油・粉唐辛子・にんにく・ねぎ・ごま油でタレを作る。",
+        "ko": "간장, 고춧가루, 다진 마늘, 대파, 참기름으로 양념장을 만든다."
+      },
+      {
+        "ja": "殻を半分外し、身にタレをのせてごまをふる。",
+        "ko": "껍데기 한쪽을 떼어 내고 살 위에 양념장을 얹은 뒤 깨를 뿌린다."
+      }
+    ],
+    "notes_alt": [],
+    "title_kana": "コマンムチム",
+    "title_ja": "コマンムチム（ゆでたコマク貝を薬味ダレで和えた全羅南道のおかず）"
+  },
+  {
+    "slug": "dongnae-pajeon",
+    "title_ko": "동래파전",
+    "province": "busan",
+    "category": "jeon-namul",
+    "region_basis": "サンプル: 料理名に地名（東莱・釜山）を含み、釜山の名物として広く知られる。出典は未確認（収集物ではない）",
+    "data_status": "sample",
+    "source_url": null,
+    "source_name": "自作サンプル（一般知識で記述・未収集・未検証）",
+    "source_tier": "blog",
+    "text_ko": "쪽파와 해물을 듬뿍 올려 부치는 부산 동래의 전통 파전이다.",
+    "text_ja": "わけぎと海鮮をたっぷりのせて焼く、釜山・東莱の伝統的なネギチヂミ。",
+    "ingredients": [
+      {
+        "name": "쪽파",
+        "required": true,
+        "amount_label": "300g"
+      },
+      {
+        "name": "밀가루",
+        "required": true,
+        "amount_label": "1カップ"
+      },
+      {
+        "name": "찹쌀가루",
+        "required": true,
+        "amount_label": "1/2カップ"
+      },
+      {
+        "name": "달걀",
+        "required": true,
+        "amount_label": "2個"
+      },
+      {
+        "name": "소금",
+        "required": true,
+        "amount_label": "小さじ1/2"
+      },
+      {
+        "name": "식용유",
+        "required": true,
+        "amount_label": "適量"
+      },
+      {
+        "name": "오징어",
+        "required": false,
+        "amount_label": "1杯"
+      },
+      {
+        "name": "새우",
+        "required": false,
+        "amount_label": "100g"
+      },
+      {
+        "name": "바지락",
+        "required": false,
+        "amount_label": "100g"
+      }
+    ],
+    "steps": [
+      {
+        "ja": "わけぎは根を落として洗い、フライパンの大きさに合わせて長さを揃える。",
+        "ko": "쪽파는 뿌리를 다듬어 씻고 팬 크기에 맞춰 길이를 맞춘다."
+      },
+      {
+        "ja": "小麦粉・もち米粉・塩・水を混ぜて薄めの衣を作る。",
+        "ko": "밀가루, 찹쌀가루, 소금, 물을 섞어 묽은 반죽을 만든다."
+      },
+      {
+        "ja": "油をひいた熱いフライパンにわけぎを並べて衣をかけ、海鮮をのせる。",
+        "ko": "기름 두른 팬에 쪽파를 나란히 놓고 반죽을 끼얹은 뒤 해물을 올린다."
+      },
+      {
+        "ja": "溶き卵をかけ、裏返して両面をこんがり焼く。",
+        "ko": "달걀물을 얹고 뒤집어 앞뒤를 노릇하게 부친다."
+      }
+    ],
+    "notes_alt": [],
+    "title_kana": "トンネパジョン",
+    "title_ja": "トンネパジョン（わけぎと海鮮をのせて焼く釜山・東莱のネギチヂミ）"
+  },
+  {
+    "slug": "andong-jjimdak",
+    "title_ko": "안동찜닭",
+    "province": "gyeongbuk",
+    "category": "gui-jjim-jorim",
+    "region_basis": "サンプル: 料理名に地名（安東）を含み、慶尚北道の名物として広く知られる。出典は未確認（収集物ではない）",
+    "data_status": "sample",
+    "source_url": null,
+    "source_name": "自作サンプル（一般知識で記述・未収集・未検証）",
+    "source_tier": "blog",
+    "text_ko": "닭과 당면, 채소를 간장 양념에 졸인 안동의 대표 음식이다.",
+    "text_ja": "鶏肉と春雨、野菜を醤油ダレで煮つめた、安東の代表的な料理。",
+    "ingredients": [
+      {
+        "name": "닭",
+        "required": true,
+        "amount_label": "1羽（約1kg）"
+      },
+      {
+        "name": "당면",
+        "required": true,
+        "amount_label": "100g"
+      },
+      {
+        "name": "감자",
+        "required": true,
+        "amount_label": "2個"
+      },
+      {
+        "name": "당근",
+        "required": true,
+        "amount_label": "1/2本"
+      },
+      {
+        "name": "간장",
+        "required": true,
+        "amount_label": "1/2カップ"
+      },
+      {
+        "name": "설탕",
+        "required": true,
+        "amount_label": "大さじ3"
+      },
+      {
+        "name": "마늘",
+        "required": true,
+        "amount_label": "5かけ"
+      },
+      {
+        "name": "생강",
+        "required": false,
+        "amount_label": "1かけ"
+      },
+      {
+        "name": "양파",
+        "required": false,
+        "amount_label": "1個"
+      },
+      {
+        "name": "건고추",
+        "required": false,
+        "amount_label": "3本"
+      },
+      {
+        "name": "참기름",
+        "required": false,
+        "amount_label": "大さじ1"
+      }
+    ],
+    "steps": [
+      {
+        "ja": "鶏を一口大に切り、さっとゆでこぼして余分な脂と臭みを取る。",
+        "ko": "닭은 먹기 좋게 토막 내 끓는 물에 데쳐 기름기와 냄새를 뺀다."
+      },
+      {
+        "ja": "春雨は水に浸けて戻す。じゃがいも・にんじん・玉ねぎは大きめに切る。",
+        "ko": "당면은 물에 불리고 감자, 당근, 양파는 큼직하게 썬다."
+      },
+      {
+        "ja": "鍋に鶏・醤油・砂糖・にんにく・生姜・水を入れて煮る。",
+        "ko": "냄비에 닭, 간장, 설탕, 마늘, 생강, 물을 넣고 끓인다."
+      },
+      {
+        "ja": "野菜を加えて煮含め、最後に春雨とごま油を加えて汁気が少なくなるまで煮る。",
+        "ko": "채소를 넣고 졸이다가 마지막에 당면과 참기름을 넣어 국물이 자작해질 때까지 조린다."
+      }
+    ],
+    "notes_alt": [],
+    "title_kana": "アンドンチムタク",
+    "title_ja": "アンドンチムタク（鶏肉と春雨を醤油ダレで煮つめた安東の名物）"
+  },
+  {
+    "slug": "galchi-jorim",
+    "title_ko": "갈치조림",
+    "province": "jeju",
+    "category": "gui-jjim-jorim",
+    "region_basis": "サンプル: 済州の太刀魚料理として広く知られる。出典は未確認（収集物ではない）",
+    "data_status": "sample",
+    "source_url": null,
+    "source_name": "自作サンプル（一般知識で記述・未収集・未検証）",
+    "source_tier": "blog",
+    "text_ko": "제주 갈치를 무와 함께 양념에 졸인 향토 음식이다.",
+    "text_ja": "済州の太刀魚を大根と一緒にピリ辛ダレで煮つけた郷土料理。",
+    "ingredients": [
+      {
+        "name": "갈치",
+        "required": true,
+        "amount_label": "1尾"
+      },
+      {
+        "name": "무",
+        "required": true,
+        "amount_label": "1/4本"
+      },
+      {
+        "name": "고춧가루",
+        "required": true,
+        "amount_label": "大さじ3"
+      },
+      {
+        "name": "간장",
+        "required": true,
+        "amount_label": "大さじ3"
+      },
+      {
+        "name": "마늘",
+        "required": true,
+        "amount_label": "4かけ"
+      },
+      {
+        "name": "대파",
+        "required": false,
+        "amount_label": "1本"
+      },
+      {
+        "name": "청양고추",
+        "required": false,
+        "amount_label": "2本"
+      },
+      {
+        "name": "생강",
+        "required": false,
+        "amount_label": "1かけ"
+      },
+      {
+        "name": "청주",
+        "required": false,
+        "amount_label": "大さじ2"
+      }
+    ],
+    "steps": [
+      {
+        "ja": "太刀魚はぶつ切りにして洗い、大根は厚めの半月切りにする。",
+        "ko": "갈치는 토막 내 씻고 무는 도톰하게 반달 모양으로 썬다."
+      },
+      {
+        "ja": "粉唐辛子・醤油・にんにく・生姜・酒を混ぜてタレを作る。",
+        "ko": "고춧가루, 간장, 다진 마늘, 생강, 청주를 섞어 양념장을 만든다."
+      },
+      {
+        "ja": "鍋に大根を敷いて水を少し加え、大根に火が通るまで先に煮る。",
+        "ko": "냄비에 무를 깔고 물을 조금 부어 무가 익을 때까지 먼저 끓인다."
+      },
+      {
+        "ja": "太刀魚とタレをのせ、スプーンで煮汁をかけながら煮つめ、ねぎと青唐辛子を加える。",
+        "ko": "갈치와 양념장을 올리고 국물을 끼얹으며 조리다가 대파와 고추를 넣는다."
+      }
+    ],
+    "notes_alt": [],
+    "title_kana": "カルチジョリム",
+    "title_ja": "カルチジョリム（済州の太刀魚を大根とピリ辛ダレで煮つけた料理）"
+  },
+  {
+    "slug": "gogi-guksu",
+    "title_ko": "고기국수",
+    "province": "jeju",
+    "category": "myeon",
+    "region_basis": "サンプル: 済州の郷土麺として広く知られる。出典は未確認（収集物ではない）",
+    "data_status": "sample",
+    "source_url": null,
+    "source_name": "自作サンプル（一般知識で記述・未収集・未検証）",
+    "source_tier": "blog",
+    "text_ko": "돼지뼈 육수에 삶은 돼지고기를 얹는 제주의 향토 국수다.",
+    "text_ja": "豚骨スープにゆで豚をのせる、済州の郷土麺。",
+    "ingredients": [
+      {
+        "name": "돼지등뼈",
+        "required": true,
+        "amount_label": "1kg"
+      },
+      {
+        "name": "돼지고기",
+        "required": true,
+        "amount_label": "300g"
+      },
+      {
+        "name": "소면",
+        "required": true,
+        "amount_label": "200g"
+      },
+      {
+        "name": "대파",
+        "required": true,
+        "amount_label": "2本"
+      },
+      {
+        "name": "소금",
+        "required": true,
+        "amount_label": "適量"
+      },
+      {
+        "name": "마늘",
+        "required": false,
+        "amount_label": "4かけ"
+      },
+      {
+        "name": "후추",
+        "required": false,
+        "amount_label": "少々"
+      },
+      {
+        "name": "김치",
+        "required": false,
+        "amount_label": "適量"
+      }
+    ],
+    "steps": [
+      {
+        "ja": "豚骨を水に浸けて血抜きし、一度ゆでこぼして洗う。",
+        "ko": "돼지뼈는 찬물에 담가 핏물을 빼고 한 번 끓여 씻는다."
+      },
+      {
+        "ja": "骨・豚肉・ねぎ・にんにくを水から煮て、豚肉に火が通ったら取り出して切る。",
+        "ko": "뼈, 돼지고기, 대파, 마늘을 물에서부터 끓여 고기가 익으면 건져 썬다."
+      },
+      {
+        "ja": "スープをさらに煮て塩で味を整える。麺は別にゆでて水気を切る。",
+        "ko": "국물은 더 끓여 소금으로 간을 하고, 국수는 따로 삶아 물기를 뺀다."
+      },
+      {
+        "ja": "器に麺を入れ、豚肉をのせて熱いスープを注ぎ、ねぎとこしょうをのせる。",
+        "ko": "그릇에 국수를 담고 고기를 얹은 뒤 뜨거운 국물을 붓고 대파와 후추를 올린다."
+      }
+    ],
+    "notes_alt": [],
+    "title_kana": "コギグクス",
+    "title_ja": "コギグクス（豚骨スープにゆで豚をのせる済州の郷土麺）"
+  },
+  {
+    "slug": "kimchi-jjigae",
+    "title_ko": "김치찌개",
+    "region": "national",
+    "category": "jjigae-jeongol",
+    "region_basis": "サンプル: 特定の地域名物として由来を絞れない全国共通の家庭料理のため、地域は割り当てず『全国』とした",
+    "data_status": "sample",
+    "source_url": null,
+    "source_name": "自作サンプル（一般知識で記述・未収集・未検証）",
+    "source_tier": "blog",
+    "text_ko": "잘 익은 김치와 돼지고기를 끓인 한국의 대표적인 찌개다.",
+    "text_ja": "よく熟成したキムチと豚肉を煮込む、韓国を代表する鍋料理。",
+    "ingredients": [
+      {
+        "name": "묵은지",
+        "required": true,
+        "amount_label": "300g"
+      },
+      {
+        "name": "삼겹살",
+        "required": true,
+        "amount_label": "150g"
+      },
+      {
+        "name": "두부",
+        "required": true,
+        "amount_label": "1/2丁"
+      },
+      {
+        "name": "대파",
+        "required": true,
+        "amount_label": "1本"
+      },
+      {
+        "name": "고춧가루",
+        "required": true,
+        "amount_label": "大さじ1"
+      },
+      {
+        "name": "마늘",
+        "required": true,
+        "amount_label": "2かけ"
+      },
+      {
+        "name": "양파",
+        "required": false,
+        "amount_label": "1/2個"
+      },
+      {
+        "name": "멸치육수",
+        "required": false,
+        "amount_label": "500ml"
+      }
+    ],
+    "steps": [
+      {
+        "ja": "熟成キムチを食べやすく切り、豚バラ肉も一口大に切る。",
+        "ko": "묵은지는 먹기 좋게 썰고 삼겹살도 한입 크기로 썬다."
+      },
+      {
+        "ja": "鍋に豚肉とキムチを入れて炒め、粉唐辛子とにんにくを加えてさらに炒める。",
+        "ko": "냄비에 고기와 김치를 넣고 볶다가 고춧가루와 마늘을 넣어 더 볶는다."
+      },
+      {
+        "ja": "だしを注いで中火で煮込み、キムチがやわらかくなったら豆腐とねぎを加える。",
+        "ko": "육수를 붓고 중불에서 끓이다가 김치가 부드러워지면 두부와 대파를 넣는다."
+      }
+    ],
+    "notes_alt": [
+      "だしの代わりに水で煮る家庭も多い。"
+    ],
+    "title_kana": "キムチチゲ",
+    "title_ja": "キムチチゲ（熟成キムチと豚肉を煮込む韓国の代表的な鍋）"
+  },
+  {
+    "slug": "bulgogi",
+    "title_ko": "불고기",
+    "region": "national",
+    "category": "gui-jjim-jorim",
+    "region_basis": "サンプル: 地域ごとの型（ソウル式など）はあるが、全国的に食べられる料理として全体の由来を一つの地域に絞れないため『全国』とした",
+    "data_status": "sample",
+    "source_url": null,
+    "source_name": "自作サンプル（一般知識で記述・未収集・未検証）",
+    "source_tier": "blog",
+    "text_ko": "얇게 썬 소고기를 간장 양념에 재워 구워 먹는 전통 음식이다.",
+    "text_ja": "薄切りの牛肉を醤油ダレに漬けて焼く、伝統的な料理。",
+    "ingredients": [
+      {
+        "name": "소고기",
+        "required": true,
+        "amount_label": "500g"
+      },
+      {
+        "name": "간장",
+        "required": true,
+        "amount_label": "大さじ5"
+      },
+      {
+        "name": "설탕",
+        "required": true,
+        "amount_label": "大さじ2"
+      },
+      {
+        "name": "배",
+        "required": true,
+        "amount_label": "1/4個"
+      },
+      {
+        "name": "마늘",
+        "required": true,
+        "amount_label": "4かけ"
+      },
+      {
+        "name": "참기름",
+        "required": true,
+        "amount_label": "大さじ1"
+      },
+      {
+        "name": "양파",
+        "required": false,
+        "amount_label": "1/2個"
+      },
+      {
+        "name": "대파",
+        "required": false,
+        "amount_label": "1本"
+      },
+      {
+        "name": "표고버섯",
+        "required": false,
+        "amount_label": "3個"
+      },
+      {
+        "name": "후추",
+        "required": false,
+        "amount_label": "少々"
+      },
+      {
+        "name": "깨",
+        "required": false,
+        "amount_label": "少々"
+      }
+    ],
+    "steps": [
+      {
+        "ja": "牛肉は薄切りにして、キッチンペーパーで血を軽く吸い取る。",
+        "ko": "소고기는 얇게 썰어 키친타월로 핏물을 가볍게 닦는다."
+      },
+      {
+        "ja": "醤油・砂糖・すりおろした梨・にんにく・ごま油・こしょうを混ぜ、牛肉にもみ込んで30分以上おく。",
+        "ko": "간장, 설탕, 간 배, 다진 마늘, 참기름, 후추를 섞어 고기에 버무려 30분 이상 재운다."
+      },
+      {
+        "ja": "玉ねぎ・ねぎ・椎茸を加え、熱した鍋かフライパンで汁気を飛ばすように焼く。",
+        "ko": "양파, 대파, 표고버섯을 넣고 달군 팬에 국물이 자작하게 졸아들도록 굽는다."
+      },
+      {
+        "ja": "器に盛り、ごまをふる。",
+        "ko": "그릇에 담고 깨를 뿌린다."
+      }
+    ],
+    "notes_alt": [
+      "梨がなければ、りんごのすりおろしで代用できる（本来の手順ではない）。"
+    ],
+    "title_kana": "プルコギ",
+    "title_ja": "プルコギ（薄切り牛肉を醤油ダレに漬けて焼く伝統料理）"
+  },
+  {
+    "slug": "miyeok-guk",
+    "title_ko": "미역국",
+    "region": "national",
+    "category": "guk-tang",
+    "region_basis": "サンプル: 誕生日や産後に食べる全国共通の汁物で、由来地域を特定できないため『全国』とした",
+    "data_status": "sample",
+    "source_url": null,
+    "source_name": "自作サンプル（一般知識で記述・未収集・未検証）",
+    "source_tier": "blog",
+    "text_ko": "생일과 산후에 먹는 전통 국으로, 미역을 소고기와 함께 끓인다.",
+    "text_ja": "誕生日や産後に食べる伝統的なスープで、ワカメを牛肉と一緒に煮る。",
+    "ingredients": [
+      {
+        "name": "미역",
+        "required": true,
+        "amount_label": "20g"
+      },
+      {
+        "name": "소고기",
+        "required": true,
+        "amount_label": "100g"
+      },
+      {
+        "name": "국간장",
+        "required": true,
+        "amount_label": "大さじ2"
+      },
+      {
+        "name": "참기름",
+        "required": true,
+        "amount_label": "大さじ1"
+      },
+      {
+        "name": "마늘",
+        "required": true,
+        "amount_label": "2かけ"
+      },
+      {
+        "name": "소금",
+        "required": false,
+        "amount_label": "少々"
+      }
+    ],
+    "steps": [
+      {
+        "ja": "乾燥ワカメを水に浸けて戻し、水気を絞って食べやすく切る。",
+        "ko": "마른 미역은 물에 불려 물기를 짜고 먹기 좋게 자른다."
+      },
+      {
+        "ja": "鍋にごま油を熱し、牛肉とワカメを入れて炒める。",
+        "ko": "냄비에 참기름을 두르고 소고기와 미역을 넣어 볶는다."
+      },
+      {
+        "ja": "水を注ぎ、汁用醤油とにんにくを加えて、弱火でじっくり煮る。足りなければ塩で整える。",
+        "ko": "물을 붓고 국간장과 마늘을 넣어 약한 불에서 푹 끓이고 모자라면 소금으로 간한다."
+      }
+    ],
+    "notes_alt": [],
+    "title_kana": "ミヨックク",
+    "title_ja": "ミヨックク（ワカメと牛肉を煮る、誕生日や産後に食べるスープ）"
+  }
+]

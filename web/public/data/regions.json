@@ -1,0 +1,163 @@
+{
+  "_comment": "道・市→地域の対応表。ここが唯一の定義（pipeline / web / tests はすべてこのファイルを参照）。境界の判断と『全国』『北部由来』の扱いは README「地域区分」を参照。根拠の弱い地域割り当てはしない（由来が確かでない料理は national）。",
+  "provinces": {
+    "busan": {
+      "label_ja": "釜山広域市",
+      "label_ko": "부산광역시",
+      "region": "gyeongsang"
+    },
+    "chungbuk": {
+      "label_ja": "忠清北道",
+      "label_ko": "충청북도",
+      "region": "chungcheong"
+    },
+    "chungnam": {
+      "label_ja": "忠清南道",
+      "label_ko": "충청남도",
+      "region": "chungcheong"
+    },
+    "daegu": {
+      "label_ja": "大邱広域市",
+      "label_ko": "대구광역시",
+      "region": "gyeongsang"
+    },
+    "daejeon": {
+      "label_ja": "大田広域市",
+      "label_ko": "대전광역시",
+      "region": "chungcheong"
+    },
+    "gangwon": {
+      "label_ja": "江原特別自治道",
+      "label_ko": "강원특별자치도",
+      "region": "gangwon"
+    },
+    "gwangju": {
+      "label_ja": "光州広域市",
+      "label_ko": "광주광역시",
+      "region": "jeolla"
+    },
+    "gyeongbuk": {
+      "label_ja": "慶尚北道",
+      "label_ko": "경상북도",
+      "region": "gyeongsang"
+    },
+    "gyeonggi": {
+      "label_ja": "京畿道",
+      "label_ko": "경기도",
+      "region": "seoul-gyeonggi"
+    },
+    "gyeongnam": {
+      "label_ja": "慶尚南道",
+      "label_ko": "경상남도",
+      "region": "gyeongsang"
+    },
+    "hamgyeong": {
+      "label_ja": "咸鏡道",
+      "label_ko": "함경도",
+      "region": "north-origin"
+    },
+    "hwanghae": {
+      "label_ja": "黄海道",
+      "label_ko": "황해도",
+      "region": "north-origin"
+    },
+    "incheon": {
+      "boundary": true,
+      "label_ja": "仁川広域市",
+      "label_ko": "인천광역시",
+      "region": "seoul-gyeonggi"
+    },
+    "jeju": {
+      "label_ja": "済州特別自治道",
+      "label_ko": "제주특별자치도",
+      "region": "jeju"
+    },
+    "jeonbuk": {
+      "label_ja": "全北特別自治道",
+      "label_ko": "전북특별자치도",
+      "region": "jeolla"
+    },
+    "jeonnam": {
+      "label_ja": "全羅南道",
+      "label_ko": "전라남도",
+      "region": "jeolla"
+    },
+    "kaesong": {
+      "boundary": true,
+      "label_ja": "開城",
+      "label_ko": "개성",
+      "region": "north-origin"
+    },
+    "pyeongan": {
+      "label_ja": "平安道（平壌を含む）",
+      "label_ko": "평안도·평양",
+      "region": "north-origin"
+    },
+    "sejong": {
+      "boundary": true,
+      "label_ja": "世宗特別自治市",
+      "label_ko": "세종특별자치시",
+      "region": "chungcheong"
+    },
+    "seoul": {
+      "label_ja": "ソウル特別市",
+      "label_ko": "서울특별시",
+      "region": "seoul-gyeonggi"
+    },
+    "ulsan": {
+      "label_ja": "蔚山広域市",
+      "label_ko": "울산광역시",
+      "region": "gyeongsang"
+    }
+  },
+  "regions": {
+    "chungcheong": {
+      "hint": "大田・世宗・忠清北道・忠清南道。薄味で素朴、川魚・山菜・豆・味噌系",
+      "kind": "region",
+      "label_ja": "忠清",
+      "label_ko": "충청"
+    },
+    "gangwon": {
+      "hint": "江原道。そば・じゃがいも・とうもろこし・干したスケトウダラなど山と海の素材",
+      "kind": "region",
+      "label_ja": "江原",
+      "label_ko": "강원"
+    },
+    "gyeongsang": {
+      "hint": "釜山・大邱・蔚山・慶尚北道・慶尚南道。唐辛子と塩味の強い味付け、海産物と干物",
+      "kind": "region",
+      "label_ja": "慶尚",
+      "label_ko": "경상"
+    },
+    "jeju": {
+      "hint": "済州特別自治道。魚介・豚肉・柑橘・海藻、素材を生かした簡素な味付け",
+      "kind": "region",
+      "label_ja": "済州",
+      "label_ko": "제주"
+    },
+    "jeolla": {
+      "hint": "光州・全羅北道・全羅南道。品数の多い膳、発酵食品（ジョッカル・キムチ）と豊かな海の幸",
+      "kind": "region",
+      "label_ja": "全羅",
+      "label_ko": "전라"
+    },
+    "national": {
+      "hint": "特定の地域に由来を絞れない全国共通の料理。地域は推測で割り当てない",
+      "kind": "special",
+      "label_ja": "全国・由来不特定",
+      "label_ko": "전국"
+    },
+    "north-origin": {
+      "hint": "平壌・開城・咸興など、朝鮮半島北部に由来する料理（現在は韓国各地で食べられている）",
+      "kind": "special",
+      "label_ja": "北部由来",
+      "label_ko": "북한 지역 유래"
+    },
+    "seoul-gyeonggi": {
+      "hint": "ソウル・仁川・京畿道。宮廷・両班の流れをくむ上品な味付け、牛骨や牛肉のスープ",
+      "kind": "region",
+      "label_ja": "ソウル・京畿",
+      "label_ko": "서울·경기"
+    }
+  }
+}

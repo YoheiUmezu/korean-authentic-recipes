@@ -1,0 +1,8 @@
+# Offline fixtures for `collect.mjs --dry-run` (hosts are reserved .example names; nothing is fetched).
+#! source=Fixture 백과 tier=reference
+https://fixtures.example/recipe/bibimbap
+#! source=Fixture 레시피 tier=blog
+https://fixtures.example/recipe/kimchi-jjigae
+https://fixtures.example/recipe/miyeok-guk
+https://fixtures.example/recipe/bibimbap
+https://fixtures.example/recipe/not-found

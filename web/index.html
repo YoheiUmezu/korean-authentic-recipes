@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#ecebe4">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" href="./icons/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="./icons/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png" sizes="180x180">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="韓国料理辞典">
+  <title>韓国料理辞典 — 伝統レシピ・食材逆引き</title>
+  <meta name="description" content="手持ちの食材から、ソウル・京畿、江原、忠清、全羅、慶尚、済州の伝統的な韓国料理を逆引きできる個人用の辞典。">
+  <script src="./config.js"></script>
+  <script type="module" src="./src/main.js"></script>
+</head>
+<body>
+  <a class="skip" href="#results">料理の一覧へ移動</a>
+  <header class="masthead">
+    <div class="masthead__inner">
+      <div class="brand">
+        <span class="brand__patch" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+        <div>
+          <h1 class="wordmark">韓国料理辞典</h1>
+          <p class="masthead__sub">手持ちの食材から引く、伝統の韓国料理</p>
+        </div>
+      </div>
+      <p class="masthead__count" id="catalog-count" aria-live="polite"></p>
+    </div>
+    <div class="seam-band" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  </header>
+
+  <div class="notice" id="sample-notice" role="note" hidden>
+    <strong>サンプルデータ（未収集・未検証）</strong>
+    <span>掲載の料理・分量・工程は一般知識で書いた見本で、ネットワーク収集も裏取りもしていません。収集後のデータに差し替えると、この表示は消えます。</span>
+  </div>
+
+  <div class="layout">
+    <aside class="pantry" aria-labelledby="pantry-title">
+      <h2 id="pantry-title" class="section-title">手持ちの食材</h2>
+
+      <div class="combo" role="search">
+        <label class="sr-only" for="ing-input">食材名で検索</label>
+        <svg class="combo__icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg>
+        <input id="ing-input" class="combo__input" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="done"
+               role="combobox" aria-expanded="false" aria-controls="ing-list" aria-autocomplete="list"
+               placeholder="例: ごま油・대파・고추장">
+        <ul id="ing-list" class="combo__list" role="listbox" aria-label="食材の候補" hidden></ul>
+      </div>
+
+      <div class="selected" aria-live="polite">
+        <p class="selected__label" id="selected-label">選択中の食材 <span id="selected-count" class="num"></span></p>
+        <ul id="selected-chips" class="chips" aria-labelledby="selected-label"></ul>
+        <p id="selected-empty" class="hint">日本語・ハングル・ローマ字で入力するか、下の分類から選べます。</p>
+        <button id="clear-all" class="linkbtn" type="button" hidden>すべて解除</button>
+      </div>
+
+      <details id="browse" class="browse" open>
+        <summary class="browse__summary"><span>分類から選ぶ</span>
+          <svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
+        <div id="cat-tabs" class="cat-tabs" role="group" aria-label="食材の分類"></div>
+        <ul id="cat-chips" class="pick-grid" aria-live="polite"></ul>
+      </details>
+    </aside>
+
+    <main class="results" id="results" tabindex="-1">
+      <section class="regions" aria-labelledby="regions-title">
+        <h2 id="regions-title" class="sr-only">地域で絞り込む</h2>
+        <div id="region-tabs" class="region-tabs" role="group" aria-label="地域"></div>
+        <p id="region-hint" class="region-hint"></p>
+        <div id="kind-tabs" class="kinds" role="group" aria-label="出典の種別" hidden></div>
+      </section>
+
+      <div class="toolbar">
+        <h2 class="section-title toolbar__title">料理 <span id="result-count" class="num"></span></h2>
+        <details class="filters" id="filters" open>
+          <summary class="filters__summary"><span>絞り込み・並び替え</span><svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
+          <div class="toolbar__filters">
+            <label class="field field--name"><span>料理名で探す</span><input id="f-name" class="field__input" type="search" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" placeholder="キムチ・きむち・김치"></label>
+            <label class="field"><span>道・市</span><select id="f-province"></select></label>
+            <label class="field"><span>区分</span><select id="f-category"></select></label>
+            <label class="field"><span>並び順</span><select id="f-sort"></select></label>
+          </div>
+        </details>
+      </div>
+      <p id="match-note" class="match-note"></p>
+      <div id="status" class="status" role="status"></div>
+      <ol id="cards" class="cards"></ol>
+    </main>
+  </div>
+
+  <footer class="colophon"><p>伝統度は出典・地域性・工程の典型性から付けた 1〜5 の目安です。分量は目安としてご利用ください。韓国語は出典の表記のまま併記しています。「全国」は由来を特定の地域に絞れない料理で、地域は推測で割り当てていません。</p></footer>
+  <noscript><p class="status">この辞典の表示には JavaScript が必要です。</p></noscript>
+</body>
+</html>

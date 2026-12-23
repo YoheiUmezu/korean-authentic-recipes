@@ -1,0 +1,5 @@
+{
+  "https://fixtures.example/recipe/bibimbap": { "html": "bibimbap.html", "images": { "https://fixtures.example/img/bibimbap.jpg": "images/bibimbap.jpg" } },
+  "https://fixtures.example/recipe/kimchi-jjigae": { "html": "kimchi-jjigae.html", "images": { "https://fixtures.example/img/kimchi-jjigae.jpg": "images/kimchi-jjigae.jpg" } },
+  "https://fixtures.example/recipe/miyeok-guk": { "html": "miyeok-guk.html", "images": {} }
+}

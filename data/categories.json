@@ -1,0 +1,28 @@
+{
+  "ingredient_categories": {
+    "meat": "牛・豚・鶏",
+    "seafood": "魚介・干物",
+    "egg-tofu": "卵・豆腐・豆",
+    "vegetable": "野菜・山菜・きのこ",
+    "aromatic": "香味野菜",
+    "spice": "粉唐辛子・薬味・ごま",
+    "sauce": "醤・調味料・酒",
+    "oil": "油脂",
+    "grain": "米・麺・粉・餅",
+    "preserved": "キムチ・漬物・乾物",
+    "seaweed": "海藻",
+    "sweet": "甘味・果実・ナッツ",
+    "stock": "だし・スープ"
+  },
+  "recipe_categories": {
+    "guk-tang": "국・탕（汁物・スープ）",
+    "jjigae-jeongol": "찌개・전골（鍋・煮込み）",
+    "bap-juk": "밥・죽（ご飯・粥）",
+    "myeon": "면（麺）",
+    "gui-jjim-jorim": "구이・찜・조림（焼く・蒸す・煮つける）",
+    "jeon-namul": "전・무침・나물（チヂミ・和え物・ナムル）",
+    "hoe-naengchae": "회・냉채（刺身・冷菜）",
+    "kimchi-jeotgal": "김치・젓갈・장아찌（発酵・漬物）",
+    "tteok-hangwa": "떡・한과・음료（餅・菓子・飲み物）"
+  }
+}

@@ -1,0 +1,37 @@
+# secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+collector/.env
+.claude/settings.local.json
+
+# dependencies / build output
+node_modules/
+web/dist/
+build/
+*.sqlite
+*.sqlite-journal
+
+# collected raw material and intermediates (never committed)
+raw/
+data/extracted/
+media/originals/
+docs/_work/
+
+# third-party-derived content (the GitHub repo may be PUBLIC): curated recipes, the exported dataset and collected photos stay local.
+# data/source (hand-written SAMPLE, used by tests) stays tracked.
+data/collected/
+web/public/data/recipes.json
+web/public/data/ingredients.json
+web/public/media/korean/recipes/
+
+# review artefacts (regenerate with `npm run screenshots`)
+screenshots/
+
+.DS_Store
+
+# local editor tooling
+.cursor/
+.claude/settings.local.json

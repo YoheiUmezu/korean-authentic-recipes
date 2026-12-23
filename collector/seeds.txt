@@ -1,0 +1,173 @@
+# 韓国料理辞典 — 収集シード（一回限り・KR 出口の VPN 経由）。
+# 書式: `#! source=… tier=reference|blog` は以降の URL の出典名と格。`# region=… dish=…` は採録時の地域・料理の目安（収集器は無視）。
+# 実在確認（WebSearch ＋ curl の HTTP ステータス）の結果と、保留・ブロックの扱いは docs/seed-status.md。本文は保存していない。
+# robots.txt 禁止・403・429・ログイン壁・キャプチャは回避せずスキップし、raw/skip-log.jsonl に理由を残す。
+# 地域 seoul-gyeonggi=ソウル・京畿 / gangwon=江原 / chungcheong=忠清 / jeolla=全羅 / gyeongsang=慶尚 / jeju=済州 / national=全国・由来不特定 / north-origin=北部由来。
+
+# ---------- seoul-gyeonggi ----------
+#! source=만개의레시피 (10000recipe.com) tier=blog
+# region=seoul-gyeonggi dish=설렁탕
+https://www.10000recipe.com/recipe/6857440
+https://www.10000recipe.com/recipe/6903744
+# region=seoul-gyeonggi dish=육개장(서울식)
+https://www.10000recipe.com/recipe/6835389
+# region=seoul-gyeonggi dish=궁중떡볶이
+https://www.10000recipe.com/recipe/6885696
+# region=north-origin dish=보쌈김치(개성)
+https://www.10000recipe.com/recipe/6861655
+# region=north-origin dish=조랭이떡국(개성)
+https://www.10000recipe.com/recipe/101456
+# region=seoul-gyeonggi dish=강화순무김치
+https://www.10000recipe.com/recipe/6838853
+https://www.10000recipe.com/recipe/6900754
+
+# ---------- gangwon ----------
+#! source=한국민족문화대백과사전 (encykorea.aks.ac.kr) tier=reference
+# region=gangwon dish=막국수
+https://encykorea.aks.ac.kr/Article/E0017500
+#! source=만개의레시피 (10000recipe.com) tier=blog
+# region=gangwon dish=감자옹심이
+https://www.10000recipe.com/recipe/6846782
+https://www.10000recipe.com/recipe/6896901
+# region=gangwon dish=황태구이
+https://www.10000recipe.com/recipe/6837773
+# region=gangwon dish=초당순두부
+https://www.10000recipe.com/recipe/6915150
+# region=gangwon dish=감자전
+https://www.10000recipe.com/recipe/6894618
+https://www.10000recipe.com/recipe/6946487
+# region=gangwon dish=메밀전병
+https://www.10000recipe.com/recipe/423515
+https://www.10000recipe.com/recipe/6535041
+# region=gangwon dish=오징어순대
+https://www.10000recipe.com/recipe/6847963
+# region=gangwon dish=메밀총떡
+https://www.10000recipe.com/recipe/6962577
+
+# ---------- chungcheong ----------
+#! source=농식품올바로 향토음식 (koreanfood.rda.go.kr) tier=reference
+# region=chungcheong dish=어죽  ※韓国外から TLS 検証エラー。KR 出口で再確認
+https://koreanfood.rda.go.kr/kfi/tfSrch08/view?menuId=PS03520&tfcode=89701
+#! source=만개의레시피 (10000recipe.com) tier=blog
+# region=chungcheong dish=어죽
+https://www.10000recipe.com/recipe/7004264
+# region=chungcheong dish=올갱이국
+https://www.10000recipe.com/recipe/6838607
+https://www.10000recipe.com/recipe/6850827
+# region=chungcheong dish=어리굴젓
+https://www.10000recipe.com/recipe/5623453
+# region=chungcheong dish=두부두루치기(대전식)
+https://www.10000recipe.com/recipe/6868139
+
+# ---------- jeolla ----------
+#! source=한국민족문화대백과사전 (encykorea.aks.ac.kr) tier=reference
+# region=jeolla dish=전주비빔밥
+https://encykorea.aks.ac.kr/Article/E0049662
+#! source=농식품올바로 향토음식 (koreanfood.rda.go.kr) tier=reference
+# region=jeolla dish=순두부찌개(전북)  ※韓国外から TLS 検証エラー。KR 出口で再確認
+https://koreanfood.rda.go.kr/kfi/tfSrch08/view?menuId=PS03520&tfcode=91881
+#! source=만개의레시피 (10000recipe.com) tier=blog
+# region=jeolla dish=전주비빔밥
+https://www.10000recipe.com/recipe/153985
+# region=jeolla dish=홍어무침
+https://www.10000recipe.com/recipe/6926666
+# region=jeolla dish=꼬막비빔밥
+https://www.10000recipe.com/recipe/6910029
+# region=jeolla dish=돌산갓김치
+https://www.10000recipe.com/recipe/7040057
+# region=jeolla dish=떡갈비(담양)
+https://www.10000recipe.com/recipe/6953694
+https://www.10000recipe.com/recipe/6988811
+# region=jeolla dish=전주콩나물국밥
+https://www.10000recipe.com/recipe/6945482
+
+# ---------- gyeongsang ----------
+#! source=한국민족문화대백과사전 (encykorea.aks.ac.kr) tier=reference
+# region=gyeongsang dish=안동식혜
+https://encykorea.aks.ac.kr/Article/E0068243
+#! source=농식품올바로 향토음식 (koreanfood.rda.go.kr) tier=reference
+# region=gyeongsang dish=갱죽  ※韓国外から TLS 検証エラー。KR 出口で再確認
+https://koreanfood.rda.go.kr/kfi/tfSrch08/view?menuId=PS03520&tfcode=90969
+#! source=만개의레시피 (10000recipe.com) tier=blog
+# region=gyeongsang dish=동래파전
+https://www.10000recipe.com/recipe/6902463
+https://www.10000recipe.com/recipe/6899654
+# region=gyeongsang dish=부산 돼지국밥
+https://www.10000recipe.com/recipe/6839228
+https://www.10000recipe.com/recipe/6988327
+# region=gyeongsang dish=안동찜닭
+https://www.10000recipe.com/recipe/6854582
+https://www.10000recipe.com/recipe/6280148
+# region=gyeongsang dish=안동식혜
+https://www.10000recipe.com/recipe/7018395
+# region=gyeongsang dish=대구식 육개장(따로국밥)
+https://www.10000recipe.com/recipe/6880784
+# region=gyeongsang dish=재첩국
+https://www.10000recipe.com/recipe/6773741
+# region=gyeongsang dish=부산 밀면
+https://www.10000recipe.com/recipe/6987756
+# region=gyeongsang dish=충무김밥
+https://www.10000recipe.com/recipe/6933852
+
+# ---------- jeju ----------
+#! source=한국민족문화대백과사전 (encykorea.aks.ac.kr) tier=reference
+# region=jeju dish=자리물회
+https://encykorea.aks.ac.kr/Article/E0047901
+#! source=만개의레시피 (10000recipe.com) tier=blog
+# region=jeju dish=몸국
+https://www.10000recipe.com/recipe/6985829
+# region=jeju dish=고기국수
+https://www.10000recipe.com/recipe/6935355
+# region=jeju dish=옥돔구이
+https://www.10000recipe.com/recipe/6920094
+# region=jeju dish=갈치국
+https://www.10000recipe.com/recipe/6955445
+# region=jeju dish=빙떡
+https://www.10000recipe.com/recipe/6989482
+# region=jeju dish=한치물회
+https://www.10000recipe.com/recipe/6852429
+
+# ---------- national (由来地域を特定しない全国共通の料理) ----------
+#! source=한국민족문화대백과사전 (encykorea.aks.ac.kr) tier=reference
+# region=national dish=불고기
+https://encykorea.aks.ac.kr/Contents/Item/E0024912
+# region=national dish=된장찌개
+https://encykorea.aks.ac.kr/Article/E0016942
+# region=national dish=갈비찜
+https://encykorea.aks.ac.kr/Article/E0000650
+#! source=농식품올바로 김치 (koreanfood.rda.go.kr) tier=reference
+# region=national dish=배추김치  ※韓国外から TLS 検証エラー。KR 出口で再確認
+https://koreanfood.rda.go.kr/kfi/kimchi/kimchi_01
+#! source=만개의레시피 (10000recipe.com) tier=blog
+# region=national dish=소고기미역국
+https://www.10000recipe.com/recipe/6961333
+# region=national dish=도토리묵
+https://www.10000recipe.com/recipe/6992712
+
+# ================= 保留・ブロック（コメントアウト。理由は docs/seed-status.md） =================
+# [保留: 材料の分量が確認できない／伝統的手順か要確認。KR 出口で本文を見てから判断]
+# https://www.10000recipe.com/recipe/112794      # 신선로: タイトルのみ確認
+# https://www.10000recipe.com/recipe/6942636     # 궁중떡볶이(予備): アレンジでないか要確認
+# https://www.10000recipe.com/recipe/6849278     # 부산 어묵탕: 伝統的手順か要確認
+# https://www.10000recipe.com/recipe/6968125     # 제주 해물뚝배기: 伝統的手順か要確認
+# https://www.10000recipe.com/recipe/6986488     # 다슬기수제비: 地域の根拠が弱い
+# https://encykorea.aks.ac.kr/Article/E0058859   # 탕평채: 分量なし（解説中心）
+# https://encykorea.aks.ac.kr/Article/E0023454   # 보쌈김치(개성): 分量なし
+# https://encykorea.aks.ac.kr/Article/E0051699   # 조랭이떡국(개성): 分量なし
+# https://encykorea.aks.ac.kr/Article/E0038558   # 오징어순대: 分量なし
+# https://encykorea.aks.ac.kr/Article/E0022570   # 호박범벅: 分量なし・地域の根拠が弱い
+# https://encykorea.aks.ac.kr/Article/E0080033   # 전주콩나물국밥: 分量なし
+# https://encykorea.aks.ac.kr/Article/E0017168   # 따로국밥: 分量なし
+# https://encykorea.aks.ac.kr/Article/E0076622   # 헛제삿밥: 膳の紹介中心
+# https://encykorea.aks.ac.kr/Article/E0054898   # 진주비빔밥: 分量なし
+# https://encykorea.aks.ac.kr/Article/E0080060   # 고기국수: 内容未確認
+# https://encykorea.aks.ac.kr/Article/E0076960   # 김치 담그기: 分量なし
+# [予備 URL（同じ料理の別投稿。主 URL が取れなかったときの差し替え用）]
+# https://www.10000recipe.com/recipe/6839324     # 대구식 육개장
+# https://www.10000recipe.com/recipe/6976805     # 재첩국
+# https://www.10000recipe.com/recipe/6909044     # 몸국
+# https://www.10000recipe.com/recipe/7021140     # 옥돔구이
+# https://www.10000recipe.com/recipe/7040822     # 갈치국
+# https://www.10000recipe.com/recipe/6866517     # 도토리묵
+# https://www.10000recipe.com/recipe/6843016     # 소고기미역국
+# https://www.10000recipe.com/recipe/7040357     # 갈비찜
